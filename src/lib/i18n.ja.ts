@@ -358,6 +358,8 @@ export const ja: Record<TKey, string> = {
   "auth.resetHint": "登録したメールアドレスにリンクを送ります。",
   "auth.resetSubmit": "再設定リンクを送る",
   "auth.resetSent": "受信箱を確認してください。{email} に再設定リンクを送りました。",
+  "auth.saveNew": "新しいパスワードを保存",
+  "auth.newPassSaved": "新しいパスワードを保存しました。",
   "auth.backToSignIn": "ログインに戻る",
   "auth.signUpSent": "あと少しです。{email} に送ったメールのリンクを開いてください。",
   "auth.error": "うまくいきませんでした：{message}",
@@ -368,6 +370,8 @@ export const ja: Record<TKey, string> = {
   "auth.signOut": "ログアウト",
   "auth.signedOut": "ログアウトしました。",
   "auth.googleFailed": "Google ログインが完了しませんでした。もう一度お試しください。",
+  "auth.kakao": "Kakaoで続ける",
+  "auth.kakaoFailed": "Kakaoでのログインが完了しませんでした。もう一度お試しください。",
   "auth.emailAlerts": "新しい部屋や Zwihome のお知らせをメールで受け取る",
   "auth.emailAlertsHint":
     "任意です。このメール以外にはアドレスを使いません（広告には使いません）。アカウントからいつでも止められます。",

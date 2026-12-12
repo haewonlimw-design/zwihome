@@ -1,3 +1,4 @@
+import { CITIES } from "./cities";
 import { approximatePoint, districtOptions } from "./districts";
 import type { Anmeldung, MoveOutKind, RoomType } from "./filters";
 import type { Lang, TKey } from "./i18n";
@@ -41,7 +42,9 @@ export function emptyListingFields(lang: Lang): ListingFieldsValues {
   return {
     title: "",
     description: "",
-    city: "Berlin",
+    // The Seoul catalogue's first area: the select shows this, so the default
+    // has to be an area the catalogue knows.
+    city: CITIES[0]?.name ?? "Mapo · Hongdae/Sinchon",
     district: "",
     move_in: "",
     move_out: "",

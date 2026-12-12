@@ -365,6 +365,8 @@ export const it: Record<TKey, string> = {
   "auth.resetHint": "Inviamo un link al tuo indirizzo registrato.",
   "auth.resetSubmit": "Invia il link",
   "auth.resetSent": "Controlla la posta: abbiamo inviato un link a {email}.",
+  "auth.saveNew": "Salva la nuova password",
+  "auth.newPassSaved": "La nuova password è salvata.",
   "auth.backToSignIn": "Torna all'accesso",
   "auth.signUpSent": "Quasi fatto. Apri il link nell'e-mail che abbiamo inviato a {email}.",
   "auth.error": "Non ha funzionato: {message}",
@@ -375,6 +377,8 @@ export const it: Record<TKey, string> = {
   "auth.signOut": "Esci",
   "auth.signedOut": "Sei uscito.",
   "auth.googleFailed": "L'accesso con Google non è terminato. Riprova.",
+  "auth.kakao": "Continua con Kakao",
+  "auth.kakaoFailed": "L'accesso con Kakao non è andato a buon fine. Riprova.",
   "auth.emailAlerts": "Avvisami via e-mail di stanze nuove e novità di Zwihome",
   "auth.emailAlertsHint":
     "Facoltativo. Usiamo il tuo indirizzo solo per queste e-mail, mai per pubblicità, e puoi disattivarle quando vuoi dal tuo account.",

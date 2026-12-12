@@ -19,12 +19,14 @@ import { useEffect, useState } from "react";
 
 import { ExternalContactCta } from "@/components/external-contact-cta";
 import { FavoriteButton } from "@/components/favorite-button";
+import { MessageDialog } from "@/components/message-dialog";
 import { TermHint } from "@/components/term-hint";
 import { PhotoGallery } from "@/components/photo-gallery";
 import { ShareListing } from "@/components/share-listing";
 import { VerificationBadge } from "@/components/verification-badge";
 import { ReportDialog } from "@/components/report-dialog";
 import { Button } from "@/components/ui/button";
+import { useAuth } from "@/hooks/use-auth";
 import { useLang } from "@/hooks/use-lang";
 import { cityLabel, locationLabel } from "@/lib/cities";
 import { formatEuro } from "@/lib/i18n";
@@ -118,7 +120,8 @@ function ListingDetail() {
   // The toggle appears whenever there is something to switch between; a room
   // without a translation keeps its own words and no toggle.
   const canTranslate = translation !== null && !ownLanguageOnly;
-  const isOwner = false;
+  const { user } = useAuth();
+  const isOwner = !!user && user.id === listing.owner_id;
   const stay = stayLabel(listing.move_in, listing.move_out, listing.move_out_kind, lang);
   const anmeldungValue =
     listing.anmeldung === "yes"
@@ -383,13 +386,28 @@ function ListingDetail() {
                     listingLanguage={listing.language}
                   />
                 </>
-              ) : (
+              ) : isOwner ? (
+                <Link
+                  to="/listings/$id/edit"
+                  params={{ id: listing.id }}
+                  className="flex h-11 items-center justify-center gap-1.5 rounded-full border border-line text-[13.5px] font-medium"
+                >
+                  <Pencil className="size-4" strokeWidth={1.8} aria-hidden="true" />
+                  {t("edit.title")}
+                </Link>
+              ) : listing.sample ? (
                 <div className="rounded-xl bg-secondary px-3.5 py-3">
                   <p className="text-[12.5px] font-semibold text-ink">{t("sample.cta")}</p>
                   <p className="mt-1 text-[12px] leading-relaxed text-ink-soft">
                     {t("sample.notice")}
                   </p>
                 </div>
+              ) : (
+                <MessageDialog
+                  listingId={listing.id}
+                  ownerId={listing.owner_id}
+                  title={text.title}
+                />
               )}
             </div>
 

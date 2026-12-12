@@ -358,6 +358,8 @@ export const tr: Record<TKey, string> = {
   "auth.resetHint": "Kayıtlı e-posta adresine bir bağlantı göndeririz.",
   "auth.resetSubmit": "Bağlantı gönder",
   "auth.resetSent": "Gelen kutunu kontrol et: {email} adresine bir bağlantı gönderdik.",
+  "auth.saveNew": "Yeni şifreyi kaydet",
+  "auth.newPassSaved": "Yeni şifren kaydedildi.",
   "auth.backToSignIn": "Girişe dön",
   "auth.signUpSent": "Neredeyse bitti. {email} adresine gönderdiğimiz e-postadaki bağlantıyı aç.",
   "auth.error": "İşe yaramadı: {message}",
@@ -368,6 +370,8 @@ export const tr: Record<TKey, string> = {
   "auth.signOut": "Çıkış yap",
   "auth.signedOut": "Çıkış yaptın.",
   "auth.googleFailed": "Google ile giriş tamamlanmadı. Yeniden dene.",
+  "auth.kakao": "Kakao ile devam et",
+  "auth.kakaoFailed": "Kakao girişi tamamlanmadı. Lütfen tekrar dene.",
   "auth.emailAlerts": "Yeni odalar ve Zwihome haberleri için e-posta gönder",
   "auth.emailAlertsHint":
     "İsteğe bağlı. Adresini yalnızca bu e-postalar için kullanırız, reklam için asla; hesabından istediğin zaman kapatabilirsin.",

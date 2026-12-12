@@ -357,6 +357,8 @@ export const vi: Record<TKey, string> = {
   "auth.resetHint": "Chúng tôi gửi liên kết đến email đã đăng ký của bạn.",
   "auth.resetSubmit": "Gửi liên kết",
   "auth.resetSent": "Kiểm tra hộp thư: chúng tôi đã gửi liên kết đến {email}.",
+  "auth.saveNew": "Lưu mật khẩu mới",
+  "auth.newPassSaved": "Đã lưu mật khẩu mới.",
   "auth.backToSignIn": "Quay lại đăng nhập",
   "auth.signUpSent": "Gần xong. Mở liên kết trong email chúng tôi gửi đến {email}.",
   "auth.error": "Không thành công: {message}",
@@ -367,6 +369,8 @@ export const vi: Record<TKey, string> = {
   "auth.signOut": "Đăng xuất",
   "auth.signedOut": "Bạn đã đăng xuất.",
   "auth.googleFailed": "Đăng nhập Google chưa hoàn tất. Vui lòng thử lại.",
+  "auth.kakao": "Tiếp tục với Kakao",
+  "auth.kakaoFailed": "Đăng nhập Kakao chưa hoàn tất. Hãy thử lại.",
   "auth.emailAlerts": "Gửi email cho tôi về phòng mới và tin Zwihome",
   "auth.emailAlertsHint":
     "Tùy chọn. Chúng tôi chỉ dùng địa chỉ của bạn cho những email này — không bao giờ cho quảng cáo — và bạn có thể tắt bất cứ lúc nào trong tài khoản.",

@@ -1,9 +1,12 @@
+import { useNavigate } from "@tanstack/react-router";
 import { Heart } from "lucide-react";
 import { useEffect, useState, type MouseEvent } from "react";
 
 import { Button } from "@/components/ui/button";
+import { useAuth } from "@/hooks/use-auth";
 import { useLang } from "@/hooks/use-lang";
 import { useFavoriteIds, useToggleFavorite } from "@/lib/favorites";
+import { currentPath } from "@/lib/return-path";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -34,6 +37,8 @@ export function FavoriteButton({
   className,
 }: Props) {
   const { t } = useLang();
+  const { user } = useAuth();
+  const navigate = useNavigate();
   const savedIds = useFavoriteIds();
   const { toggle, pendingId } = useToggleFavorite();
   const saved = savedIds.has(listingId);
@@ -49,8 +54,12 @@ export function FavoriteButton({
     // The heart sits on a card that is one big link: it must not open the room.
     event.preventDefault();
     event.stopPropagation();
+    if (!user) {
+      void navigate({ to: "/auth", search: { mode: "signup", redirect: currentPath() } });
+      return;
+    }
     if (hasCount) setShown(Math.max((shown ?? 0) + (saved ? -1 : 1), 0));
-    toggle({ listingId, favorite: !saved });
+    toggle(listingId, !saved);
   };
 
   return (
