@@ -41,6 +41,8 @@ export function ListingFields({
   // speaks its own locale, and the host should not have to press save to learn
   // that the year is wrong.
   const dateHint = (value: string) => {
+    // An empty field is not a mistake yet: the hint waits for something typed.
+    if (value.trim() === "") return null;
     const problem = stayDateProblem(value);
     if (!problem) return null;
     return (
