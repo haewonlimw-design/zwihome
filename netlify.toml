@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Netlify's build image ships Node 22; pin it so the local build and the
+  # hosted build use the same runtime.
+  NODE_VERSION = "22"
+  # Nitro auto-detects Netlify on its build bots; pinning the preset keeps the
+  # output (dist/ for static assets, .netlify/functions-internal for the server
+  # handler) the same when the build runs anywhere else.
+  NITRO_PRESET = "netlify"
