@@ -41,13 +41,13 @@ describe("sharing Zwihome from the about page", () => {
     Object.defineProperty(navigator, "share", { configurable: true, value: share });
     renderIn("ko");
 
-    fireEvent.click(screen.getByRole("button", { name: /친구에게 Zwihome 공유하기/ }));
+    fireEvent.click(screen.getByRole("button", { name: /친구에게 쯔비홈 공유하기/ }));
 
     await waitFor(() => expect(share).toHaveBeenCalledTimes(1));
     const payload = share.mock.calls[0]?.[0] as { url: string; text: string };
     expect(payload.url).toBe(SITE_URL);
     expect(payload.text).toContain(SITE_URL);
-    expect(payload.text).toContain("Zwihome");
+    expect(payload.text).toContain("쯔비홈");
   });
 
   it("copies the same line where the browser has no share sheet", async () => {
@@ -56,7 +56,7 @@ describe("sharing Zwihome from the about page", () => {
     Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText } });
     renderIn("ko");
 
-    fireEvent.click(screen.getByRole("button", { name: /친구에게 Zwihome 공유하기/ }));
+    fireEvent.click(screen.getByRole("button", { name: /친구에게 쯔비홈 공유하기/ }));
 
     await waitFor(() => expect(writeText).toHaveBeenCalledTimes(1));
     expect(writeText.mock.calls[0]?.[0]).toContain(SITE_URL);
