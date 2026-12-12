@@ -1,10 +1,10 @@
 [build]
-  command = "npm run build"
+  # The app is set up with Bun (bun.lock is committed), and Bun installs the
+  # dev dependencies Vite needs; npm's resolver fails on this dependency graph.
+  command = "bun run build"
   publish = "dist"
 
 [build.environment]
-  # Vite, TypeScript and the test runner are devDependencies, and the build
-  # needs them; the install line above therefore asks for them explicitly.
   # Netlify's build image ships Node 22; pin it so the local build and the
   # hosted build use the same runtime.
   NODE_VERSION = "22"
