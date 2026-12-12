@@ -128,7 +128,7 @@ const en = {
 
   "footer.tagline":
     "Zwihome is an information platform for temporary sublets in Seoul. We do not broker contracts and never handle payments.",
-  "footer.impressum": "Impressum",
+  "footer.impressum": "Site information",
   "footer.legal": "Legal",
   "footer.privacy": "Privacy",
   "footer.terms": "Terms",
@@ -823,7 +823,7 @@ const ko: Record<TKey, string> = {
   "brand.tagline": "쯔비홈 · 서울 단기 전대, 내 언어로",
   "beta.title": "곧 열립니다",
   "beta.body":
-    "Zwihome는 지금 서울 샘플 매물로 게시판을 준비하고 있습니다. 방을 올리기와 메시지는 실제 호스트가 모이는 대로 열어요.",
+    "쯔비홈은 지금 서울 샘플 매물로 게시판을 준비하고 있습니다. 방을 올리기와 메시지는 실제 호스트가 모이는 대로 열어요.",
   "beta.back": "매물 둘러보기",
   "brand.name": "쯔비홈",
   "card.fees": "관리비 포함",
@@ -842,7 +842,7 @@ const ko: Record<TKey, string> = {
 
   "safety.title": "직접 집을 보기 전에 절대 돈을 보내지 마세요",
   "safety.body":
-    "선입금, 집을 보기 전 결제, 열쇠 택배 요구는 대표적인 사기 수법이에요. Zwihome는 어떤 결제나 보증금도 중개하지 않습니다.",
+    "선입금, 집을 보기 전 결제, 열쇠 택배 요구는 대표적인 사기 수법이에요. 쯔비홈은 어떤 결제나 보증금도 중개하지 않습니다.",
   "safety.more": "안전 수칙",
 
   "about.browseCta": "서울 방 보러 가기",
@@ -853,11 +853,11 @@ const ko: Record<TKey, string> = {
   "about.shareFailed": "복사하지 못했어요. 주소를 직접 복사해 주세요.",
   "about.supportCta": "Zwihome 응원하기 · ₩2",
   "about.supportBody":
-    "Zwihome는 무료이고 혼자 운영합니다. ₩2는 서버·운영비를 돕는 자발적 후원이며, 이용료가 아니고 방이나 계약과는 아무 관계가 없습니다.",
+    "쯔비홈은 무료이고 혼자 운영합니다. ₩2는 서버·운영비를 돕는 자발적 후원이며, 이용료가 아니고 방이나 계약과는 아무 관계가 없습니다.",
 
   "footer.tagline":
-    "Zwihome는 서울 단기 전대 정보 플랫폼입니다. 계약을 중개하지 않고 결제를 절대 대신 처리하지 않습니다.",
-  "footer.impressum": "Impressum",
+    "쯔비홈은 서울 단기 전대 정보 플랫폼입니다. 계약을 중개하지 않고 결제를 절대 대신 처리하지 않습니다.",
+  "footer.impressum": "운영 안내",
   "footer.legal": "법적 고지",
   "footer.privacy": "개인정보처리방침",
   "footer.terms": "이용약관",
@@ -1267,7 +1267,7 @@ const ko: Record<TKey, string> = {
   "chat.live": "실시간",
   "chat.safetyTitle": "직접 집을 보기 전에 돈을 보내지 마세요",
   "chat.safetyBody":
-    "선입금, 집을 보기 전 결제, 열쇠 택배 요구는 대표적인 사기 수법이에요. Zwihome는 결제를 절대 대신 처리하지 않습니다.",
+    "선입금, 집을 보기 전 결제, 열쇠 택배 요구는 대표적인 사기 수법이에요. 쯔비홈은 결제를 절대 대신 처리하지 않습니다.",
   "chat.with": "{name}님과의 대화",
   "chat.member": "회원",
   "chat.translate": "번역",
@@ -1470,9 +1470,9 @@ const ko: Record<TKey, string> = {
     "{city}에 지금 올라온 방이 없습니다. 새 방이 등록되면 이메일로 알려드릴게요. 12개 언어로 단기 전대 매물을 찾아보세요.",
   "city.h1": "{city} 단기임대 · 단기 전대 매물",
   "city.intro":
-    "아래 방은 모두 {city}에서 방 주인이 직접 올린 매물입니다. 원하는 언어로 읽고 바로 연락하세요. Zwihome는 수수료도 보증금도 받지 않습니다.",
+    "아래 방은 모두 {city}에서 방 주인이 직접 올린 매물입니다. 원하는 언어로 읽고 바로 연락하세요. 쯔비홈은 수수료도 보증금도 받지 않습니다.",
   "city.introEmpty":
-    "{city}에 지금 올라온 방은 없습니다. Zwihome는 12개 언어로 서울 단기 전대 매물을 모읍니다. 알림을 신청하면 다음 방이 올라올 때 메일로 알려드려요.",
+    "{city}에 지금 올라온 방은 없습니다. 쯔비홈은 12개 언어로 서울 단기 전대 매물을 모읍니다. 알림을 신청하면 다음 방이 올라올 때 메일로 알려드려요.",
   "city.roomsHeading": "지금 {city}에 올라온 방",
   "city.statRooms": "매물 {n}개",
   "city.statRoomsOne": "매물 1개",
@@ -1487,8 +1487,8 @@ const ko: Record<TKey, string> = {
   "city.alertNeedLogin": "{city} 알림을 받으려면 로그인해 주세요.",
   "city.browseAll": "서울 전체 매물 보기",
   "city.post": "방 등록하기",
-  "city.otherCities": "다른 도시",
-  "city.otherCitiesHint": "Zwihome는 서울 {n}개 지역을 다룹니다. 원하는 지역을 골라 보세요.",
+  "city.otherCities": "다른 지역",
+  "city.otherCitiesHint": "쯔비홈은 서울 {n}개 지역을 다룹니다. 원하는 지역을 골라 보세요.",
   "city.guideTitle": "{city}에서 방 구하기",
   "city.guide1":
     "단기 전대는 정해진 기간만 빌리는 방입니다. 한 학기, 인턴 기간, 정식 계약 전 몇 달처럼요. Zwihome의 매물은 정확한 입주·퇴거 날짜와 관리비 포함 월세, 전입신고 가능 여부를 함께 보여주니 연락하기 전에 맞는지 알 수 있습니다.",
@@ -1571,7 +1571,7 @@ const zh: Record<TKey, string> = {
     "Zwihome 是免费的，只有一个人在运营。₩2 是自愿支持服务器和运营费用的心意，不是使用费，与房源或合同没有任何关系。",
 
   "footer.tagline": "Zwihome 是首尔短租（短租转租）的信息平台。我们不中介合同，也从不经手付款。",
-  "footer.impressum": "Impressum（出版信息）",
+  "footer.impressum": "运营信息",
   "footer.legal": "法律信息",
   "footer.privacy": "隐私政策",
   "footer.terms": "使用条款",
@@ -2264,7 +2264,7 @@ const de: Record<TKey, string> = {
 
   "footer.tagline":
     "Zwihome ist eine Informationsplattform für Untermiete in Seoul. Wir vermitteln keine Verträge und wickeln keine Zahlungen ab.",
-  "footer.impressum": "Impressum",
+  "footer.impressum": "Betreiberinfo",
   "footer.legal": "Rechtliches",
   "footer.privacy": "Datenschutz",
   "footer.terms": "Nutzungsbedingungen",

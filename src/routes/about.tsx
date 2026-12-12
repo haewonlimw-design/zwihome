@@ -8,24 +8,23 @@ import {
   InfoSections,
 } from "@/components/info-page";
 import { ShareZwi } from "@/components/share-zwi";
-import { SupportZwi } from "@/components/support-zwi";
 import { useLang } from "@/hooks/use-lang";
 import { ABOUT } from "@/lib/about";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Zwihome" },
+      { title: "Zwihome 소개 — 서울 단기 전대" },
       {
         name: "description",
         content:
-          "Zwihome is a free notice board for temporary sublets in Germany, built and run by a music student in Berlin: no broker, no commission, no deposits.",
+          "Zwihome is a free notice board for short-term sublets in Seoul, built and run by one student: no broker, no commission, no deposits.",
       },
-      { property: "og:title", content: "About — Zwihome" },
+      { property: "og:title", content: "About Zwihome" },
       {
         property: "og:description",
         content:
-          "A free notice board for Zwischenmiete in Germany, run by one student in Berlin — no broker, no fees, no payments.",
+          "A free notice board for Seoul sublets, in twelve languages — no broker, no tenant fee, no payments.",
       },
     ],
   }),
@@ -56,10 +55,6 @@ function AboutPage() {
         </Link>
         <ShareZwi className="sm:flex-1" />
       </div>
-
-      {/* Under the two ways on, and above the safety footnote: a reader who has
-          finished the page and found it useful can leave €2 for the server. */}
-      <SupportZwi />
 
       <InfoSafetyLink />
     </InfoLayout>
