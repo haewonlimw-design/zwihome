@@ -1,8 +1,10 @@
 [build]
-  command = "npm run build"
+  command = "npm install --include=dev --no-audit --no-fund && npm run build"
   publish = "dist"
 
 [build.environment]
+  # Vite, TypeScript and the test runner are devDependencies, and the build
+  # needs them; the install line above therefore asks for them explicitly.
   # Netlify's build image ships Node 22; pin it so the local build and the
   # hosted build use the same runtime.
   NODE_VERSION = "22"
