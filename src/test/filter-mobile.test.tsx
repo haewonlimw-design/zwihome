@@ -44,18 +44,18 @@ describe("the filter panel on a phone", () => {
     renderFilter();
     const sheet = await openSheet();
 
-    fireEvent.mouseDown(screen.getByRole("combobox", { name: "City" }));
+    fireEvent.mouseDown(screen.getByRole("combobox", { name: "Area" }));
 
     // The sheet is still on screen and still holds its city select.
     expect(screen.getByRole("dialog")).toBe(sheet);
-    expect(screen.getByRole("combobox", { name: "City" })).toBeTruthy();
+    expect(screen.getByRole("combobox", { name: "Area" })).toBeTruthy();
   });
 
   it("applies the chosen city instead of closing on the press", async () => {
     renderFilter();
     await openSheet();
 
-    fireEvent.change(screen.getByRole("combobox", { name: "City" }), {
+    fireEvent.change(screen.getByRole("combobox", { name: "Area" }), {
       target: { value: "Gangnam" },
     });
 
