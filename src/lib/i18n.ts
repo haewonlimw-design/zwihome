@@ -145,7 +145,7 @@ const en = {
 
   "search.title": "Find a room in Seoul",
   "search.subtitle":
-    "Find sublets across Seoul by city, dates, rent, and residence registration in one place.",
+    "Find sublets across Seoul by area, dates, rent, and residence registration in one place.",
 
   "ai.title": "✨ Find it in a sentence",
   "ai.placeholder": "A studio in Seoul under ₩700 from February, residence registration possible",
@@ -191,7 +191,7 @@ const en = {
   "filters.negotiable": "Negotiable",
   "filters.furnished": "Furnished only",
   "filters.roomType": "Room type",
-  "filters.typeWg": "WG room",
+  "filters.typeWg": "Share house",
   "filters.typeStudio": "Studio",
   "filters.typeFlat": "Whole flat",
   "filters.scope": "Boards",
@@ -236,8 +236,8 @@ const en = {
   "card.deposit": "Deposit ₩{amount}",
   "card.anmeldungYes": "residence registration possible",
   "card.anmeldungNo": "No residence registration",
-  "card.anmeldungNegotiable": "residence registration negotiable",
-  "card.anmShortYes": "residence registration",
+  "card.anmeldungNegotiable": "Residence registration negotiable",
+  "card.anmShortYes": "Residence reg.",
   "card.anmShortNo": "No residence registration",
   "card.anmShortNeg": "residence registration negotiable",
   "card.furnished": "Furnished",
@@ -245,7 +245,7 @@ const en = {
   "card.translated": "Translated",
   "card.original": "Original",
   "chip.berlin": "Hongdae/Sinchon",
-  "chip.anmeldung": "residence registration OK",
+  "chip.anmeldung": "Residence registration OK",
   "chip.under700": "Under ₩600k",
   "chip.single": "Single room",
 
@@ -1020,7 +1020,7 @@ const ko: Record<TKey, string> = {
   "detail.rentedNote": "게시자가 임대 완료로 표시한 매물이에요.",
   "detail.safetyTitle": "돈을 보내기 전에",
   "detail.safety1": "직접 또는 실시간 영상통화로 집을 확인하세요.",
-  "detail.safety2": "보증금은 Untermiete 계약서를 쓴 뒤에 보내세요.",
+  "detail.safety2": "보증금은 전대 계약서를 쓴 뒤에 보내세요.",
   "detail.safety3": "웨스턴 유니온, 상품권, 코인으로는 절대 보내지 마세요.",
   "detail.safety4":
     "전입신고는 집주인의 서면 동의가 있어야 가능해요.",
@@ -1587,7 +1587,7 @@ const zh: Record<TKey, string> = {
   "contactPage.copied": "地址已复制",
 
   "search.title": "在首尔找房子",
-  "search.subtitle": "按城市、日期、租金与可否落户，一站查找首尔各地短租房源。",
+  "search.subtitle": "按地区、日期、租金与可否办理迁入申报，一站查找首尔各地短租房源。",
 
   "ai.title": "✨ 用一句话查找",
   "ai.placeholder": "2月起首尔 700 欧以下、可登记的单间",
@@ -1631,7 +1631,7 @@ const zh: Record<TKey, string> = {
   "filters.negotiable": "可协商",
   "filters.furnished": "仅带家具",
   "filters.roomType": "房型",
-  "filters.typeWg": "WG 合租单间",
+  "filters.typeWg": "合租房单间",
   "filters.typeStudio": "单间公寓",
   "filters.typeFlat": "整套房子",
   "filters.scope": "板块",
@@ -1673,14 +1673,14 @@ const zh: Record<TKey, string> = {
   "card.anmeldungYes": "可 迁入申报",
   "card.anmeldungNo": "不可 迁入申报",
   "card.anmeldungNegotiable": "迁入申报 可协商",
-  "card.anmShortYes": "可落户",
-  "card.anmShortNo": "不可落户",
-  "card.anmShortNeg": "可协商落户",
+  "card.anmShortYes": "可迁入申报",
+  "card.anmShortNo": "不可迁入申报",
+  "card.anmShortNeg": "可协商",
   "card.furnished": "带家具",
   "card.rented": "已出租",
   "card.translated": "已翻译",
   "chip.berlin": "弘大/新村",
-  "chip.anmeldung": "可落户",
+  "chip.anmeldung": "可迁入申报",
   "chip.under700": "₩60万以下",
   "chip.single": "单间",
   "card.original": "原文",
@@ -2281,7 +2281,7 @@ const de: Record<TKey, string> = {
 
   "search.title": "Finde ein Zimmer in Seoul",
   "search.subtitle":
-    "Finde Untermieten in ganz Seoul nach Stadt, Zeitraum, Miete und Wohnsitzmeldung.",
+    "Finde Untermieten in ganz Seoul nach Gegend, Zeitraum, Miete und Wohnsitzmeldung.",
 
   "ai.title": "✨ Mit einem Satz finden",
   "ai.placeholder": "Studio in Seoul unter 700 ₩ ab Februar, Wohnsitzmeldung möglich",
