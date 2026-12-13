@@ -130,7 +130,7 @@ export const ja: Record<TKey, string> = {
     "AI の自動入力は1時間に10回までです。時間をおくか、フォームに直接入力してください。",
   "results.empty": "この条件に合う部屋はまだありません",
   "results.emptyBody":
-    "家賃の範囲を広げるか、条件をひとつ外してみてください。毎日新しい部屋が投稿されています。",
+    "家賃の範囲を広げるか、条件をひとつ外してみてください。新しい部屋が投稿されると、ここにすぐ表示されます。",
   "results.clear": "絞り込みを解除",
   "results.list": "リスト",
   "results.map": "地図",
@@ -240,8 +240,7 @@ export const ja: Record<TKey, string> = {
   "contact.clicksOne": "問い合わせ 1 回",
 
   "message.title": "投稿者にメッセージ",
-  "message.hint":
-    "内見の時間と 転入届 について聞いてみましょう。前払いは絶対にしないでください。",
+  "message.hint": "内見の時間と 転入届 について聞いてみましょう。前払いは絶対にしないでください。",
   "message.placeholder": "こんにちは、この部屋はまだ空いていますか？…",
   "message.send": "送信",
   "message.sending": "送信中…",
@@ -306,7 +305,8 @@ export const ja: Record<TKey, string> = {
   "post.fieldFurnished": "家具付き",
   "post.fieldLanguage": "投稿の言語",
   "post.fieldOnlyOriginal": "書いた言語でのみ表示",
-  "post.onlyOriginalHint": "{lang}で Zwihome を見ている人にだけ表示され、他の言語には翻訳されません。",
+  "post.onlyOriginalHint":
+    "{lang}で Zwihome を見ている人にだけ表示され、他の言語には翻訳されません。",
   "post.onlyOriginalSaved": "{lang}のみで表示されます。",
   "post.fieldPhotos": "写真",
   "post.addPhotos": "写真を追加",
@@ -586,7 +586,8 @@ export const ja: Record<TKey, string> = {
   "admin.transferSearch": "会員を探す",
   "admin.transferSearchPlaceholder": "メールまたは名前",
   "admin.transferSearchEmpty": "新しい会員から表示されます。名前かメールで絞り込めます。",
-  "admin.transferNoMatch": "該当する会員がいません。まだ Zwihome に登録していない可能性があります。",
+  "admin.transferNoMatch":
+    "該当する会員がいません。まだ Zwihome に登録していない可能性があります。",
   "admin.transferClearContact": "外部の連絡先を消して Zwihome チャットを開く",
   "admin.transferClearContactHint":
     "外部の連絡先を消すと、訪問者は Zwihome の中で新しいホストにメッセージします。",
@@ -655,7 +656,8 @@ export const ja: Record<TKey, string> = {
     "新しいチャットメッセージが届いたらメールで知らせます（1つの会話につき10分に1通まで）。",
   "verify.chatOn": "チャットメールはオンです",
   "verify.chatOff": "チャットメールはオフです",
-  "verify.chatNotReady": "チャットメールはまだ送信されていません。メッセージは Zwihome に届きます。",
+  "verify.chatNotReady":
+    "チャットメールはまだ送信されていません。メッセージは Zwihome に届きます。",
   "verify.chatError": "この設定を保存できませんでした。",
 
   "city.title": "{city}の短期賃貸・短期サブレット — Zwihome",
@@ -685,7 +687,8 @@ export const ja: Record<TKey, string> = {
   "city.browseAll": "ソウル全土の部屋",
   "city.post": "部屋を掲載",
   "city.otherCities": "ほかの都市",
-  "city.otherCitiesHint": "Zwihome はソウルの {n} 都市をカバーしています。あなたの街を選んでください。",
+  "city.otherCitiesHint":
+    "Zwihome はソウルの {n} 都市をカバーしています。あなたの街を選んでください。",
   "city.guideTitle": "{city}で部屋を借りる",
   "city.guide1":
     "短期サブレット は、誰かが決まった期間だけ貸し出す部屋のこと。学期、インターン、新しい契約が始まるまでの数週間などです。どの部屋にも正確な期間、Warmmiete、転入届 の可否が表示されているので、連絡する前に合うか分かります。",
@@ -706,18 +709,18 @@ export const ja: Record<TKey, string> = {
   "card.featured": "Featured",
   "featured.heading": "⭐ Featured 上部ブースト",
   "launch.badge": "🎁 12月オープンイベント",
-  "launch.title": "₩10相当の上位表示を無料で",
+  "launch.title": "₩10,000相当の上位表示を無料で",
   "launch.body":
-    "12月にご自身で部屋を掲載すると、7日間ブースト券2枚（₩10相当）がアカウントに自動で届きます。1回押すだけで1週間リストの一番上に表示されます。",
-  "launch.gift": "Amazon.de ₩20ギフトカードの抽選も（1月2日抽選）。",
+    "12月にご自身で部屋を掲載すると、7日間ブースト券2枚（₩10,000相当）がアカウントに自動で届きます。1回押すだけで1週間リストの一番上に表示されます。",
+  "launch.gift": "スターバックス eカード ₩20,000分の抽選も（1月2日抽選）。",
   "launch.until": "先着30名 · 12月31日まで",
   "launch.spotsGone": "先着30枠はすべて埋まりました。",
-  "launch.price": "₩5 / 7日間（決済準備中）",
+  "launch.price": "₩5,000 / 7日間（決済準備中）",
   "launch.cta": "部屋を掲載して無料参加",
   "launch.seePasses": "自分の券を見る",
   "launch.claimed": "参加済み · 無料ブースト券2枚がアカウントにあります。",
   "launch.claimHint": "部屋を掲載すると券2枚が自動で届きます。",
-  "launch.passHeld": "🎟️ 7日間上部ブースト券（₩5相当）— 残り{n}枚",
+  "launch.passHeld": "🎟️ 7日間上部ブースト券（₩5,000相当）— 残り{n}枚",
   "launch.passNone": "ローンチ券2枚をすべて使用しました。",
   "launch.passSoldOut": "先着30名の枠はすべて埋まりました。",
   "launch.usePass": "券を1枚使う — 7日間上部に表示",

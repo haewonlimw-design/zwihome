@@ -65,7 +65,8 @@ export const fr: Record<TKey, string> = {
     "Trouve des locations temporaires partout en Séoul par ville, dates, loyer et déclaration de résidence, au même endroit.",
 
   "ai.title": "✨ Cherche en une phrase",
-  "ai.placeholder": "Un studio à Séoul à moins de 700 ₩ à partir de février, déclaration de résidence possible",
+  "ai.placeholder":
+    "Un studio à Séoul à moins de 700 ₩ à partir de février, déclaration de résidence possible",
   "ai.search": "Trouver",
   "ai.searching": "Lecture de ta phrase…",
   "ai.applied": "Filtres appliqués depuis ta phrase. Vérifie-les ci-dessous.",
@@ -131,7 +132,7 @@ export const fr: Record<TKey, string> = {
     "Le remplissage automatique par IA fonctionne jusqu'à 10 fois par heure. Réessaie plus tard ou remplis le formulaire toi-même.",
   "results.empty": "Aucune chambre ne correspond encore à ces filtres",
   "results.emptyBody":
-    "Élargis la fourchette de loyer ou retire un filtre : de nouvelles chambres sont publiées chaque jour.",
+    "Élargis la fourchette de loyer ou retire un filtre : les nouvelles chambres apparaissent ici dès qu'un hôte en publie une.",
   "results.clear": "Effacer les filtres",
   "results.list": "Liste",
   "results.map": "Carte",
@@ -213,7 +214,8 @@ export const fr: Record<TKey, string> = {
   "detail.safety1": "Visite la chambre en personne ou en appel vidéo.",
   "detail.safety2": "Signe un contrat de sous-location avant de payer une caution.",
   "detail.safety3": "Ne paie jamais par Western Union, cartes cadeaux ou cryptomonnaie.",
-  "detail.safety4": "L'déclaration de résidence exige l'accord écrit du propriétaire (accord écrit du bailleur).",
+  "detail.safety4":
+    "L'déclaration de résidence exige l'accord écrit du propriétaire (accord écrit du bailleur).",
   "detail.share": "Partager",
   "detail.shareCopy": "Copier le texte de partage",
   "detail.shareCopied": "Copié ! Colle-le où tu veux.",
@@ -725,19 +727,19 @@ export const fr: Record<TKey, string> = {
   "card.featured": "Featured",
   "featured.heading": "⭐ Mise en avant Featured",
   "launch.badge": "🎁 Événement de lancement de décembre",
-  "launch.title": "₩10 de mise en avant, offerts",
+  "launch.title": "₩10,000 de mise en avant, offerts",
   "launch.body":
-    "Publiez votre propre chambre en décembre : deux passes de 7 jours (valeur ₩10) arrivent automatiquement sur votre compte. Un clic et la chambre reste une semaine en tête de liste.",
+    "Publiez votre propre chambre en décembre : deux passes de 7 jours (valeur ₩10,000) arrivent automatiquement sur votre compte. Un clic et la chambre reste une semaine en tête de liste.",
   "launch.gift":
-    "Plus un tirage au sort d'une carte cadeau Amazon.de de ₩20 (tirage le 2 janvier).",
+    "Plus un tirage au sort d'une e-carte cadeau Starbucks de ₩20 000 (tirage le 2 janvier).",
   "launch.until": "30 premiers hôtes · jusqu'au 31 décembre",
   "launch.spotsGone": "Les 30 places du lancement sont prises.",
-  "launch.price": "₩5 / 7 jours (paiement bientôt)",
+  "launch.price": "₩5,000 / 7 jours (paiement bientôt)",
   "launch.cta": "Publier une chambre et participer",
   "launch.seePasses": "Voir mes passes",
   "launch.claimed": "Vous participez. Deux passes gratuits vous attendent.",
   "launch.claimHint": "Publiez une chambre et vos deux passes arrivent automatiquement.",
-  "launch.passHeld": "🎟️ Pass 7 jours (valeur ₩5) — il t'en reste {n}",
+  "launch.passHeld": "🎟️ Pass 7 jours (valeur ₩5,000) — il t'en reste {n}",
   "launch.passNone": "Vous avez utilisé vos deux passes de lancement.",
   "launch.passSoldOut": "Les 30 places du lancement sont prises.",
   "launch.usePass": "Utiliser 1 passe — 7 jours en tête",

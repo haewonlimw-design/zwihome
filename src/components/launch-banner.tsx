@@ -8,8 +8,8 @@ import { fetchLaunchBoostStatus, launchOpen } from "@/lib/featured";
 
 /**
  * December's launch offer, on the board's first screen: two free 7-day boosts
- * for the first 30 hosts who publish a room that month, and a €20 Amazon.de
- * card for three of them.
+ * (₩10,000 worth) for the first 30 hosts who publish a room that month, and a
+ * ₩20,000 Starbucks e-card for the raffle.
  *
  * It stays one thin strip so the rooms below it are the first thing the page
  * shows: the badge, the offer in one line, and the button. The roster of

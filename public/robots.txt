@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://getzwi.de/sitemap.xml
+Sitemap: https://zwihome.zwihome-kr.workers.dev/sitemap.xml

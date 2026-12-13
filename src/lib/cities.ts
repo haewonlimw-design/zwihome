@@ -123,6 +123,12 @@ const OTHER_NAMES: Record<string, OtherNames> = {
     ja: "冠岳・ソウル大",
     hi: "ग्वानक · एसएनयू",
   },
+  "Dongjak · Chung-Ang/Soongsil": {
+    ne: "दोङ्जाक · चुङ-आङ/सुङ्सिल",
+    mn: "Тонжак · Чүн-Ан/Сүншил",
+    ja: "銅雀・中央/崇実",
+    hi: "दोंगजाक · चुंग-आंग/सूंगसिल",
+  },
   "Songpa · Jamsil": {
     ne: "सोङ्पा · जाम्सिल",
     mn: "Сонгпа · Жамшил",
@@ -220,6 +226,16 @@ const POPULAR_CITY_SPECS: CitySpec[] = [
     zoom: 14,
     ko: "관악 · 서울대",
     zh: "冠岳 · 首尔大",
+  },
+  {
+    // 상도·흑석·노량진: 중앙대와 숭실대가 있는 대학가. 이 권역이 없으면 그 방들은
+    // 기타 지역으로만 올라가고 권역 페이지도 생기지 않는다.
+    name: "Dongjak · Chung-Ang/Soongsil",
+    lat: 37.509,
+    lng: 126.949,
+    zoom: 14,
+    ko: "동작 · 중앙/숭실",
+    zh: "铜雀 · 中央/崇实",
   },
   {
     name: "Seongdong · Seongsu",

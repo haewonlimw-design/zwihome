@@ -23,6 +23,8 @@ getzwi.de and a German room can never appear here.
   photo is either a `listing-photos` path (signed) or an absolute URL.
 - `src/data/kr-listings.ts` — the six opening sample rooms, already seeded into
   the database (`scripts/seed-samples.mjs`); the board itself reads the table.
+  They are `status='hidden'` now, and `isSampleRoom()` in `listings.ts` also
+  keeps any room titled `[샘플]` off the board and the sitemap.
 - `src/routes/auth.tsx` — email/password, Google and Kakao. Google and Kakao go
   through `supabase.auth.signInWithOAuth`; a provider without app keys in the
   Supabase dashboard answers with an error and the button says so.
@@ -33,7 +35,7 @@ getzwi.de and a German room can never appear here.
   member chat.
 - `src/routes/admin.tsx` — operator dashboard; the address in
   `public.admin_emails` (migration 0001) becomes admin on sign-up.
-- `src/lib/cities.ts` / `src/lib/districts.ts` — Seoul's 18 areas.
+- `src/lib/cities.ts` / `src/lib/districts.ts` — Seoul's 19 areas.
 - Money is won: `formatEuro()` in `src/lib/i18n.ts` renders `₩650,000`.
 
 ## Database
@@ -84,5 +86,6 @@ before upload. Secrets live on the Worker, not in the repo:
   pasted into the Supabase dashboard.
 - Email sending (`RESEND_API_KEY`, `RESEND_FROM_EMAIL`): verification badges,
   chat-by-mail and saved-search alerts say so on screen instead of failing.
-- The featured boost still shows the German €5 price; it needs a won price
-  before it is offered.
+- The featured boost quotes the won price (₩5,000 / 7 days) in every language;
+  paid checkout is still not wired, so the December launch hands out free
+  passes.

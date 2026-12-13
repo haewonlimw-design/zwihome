@@ -2,7 +2,7 @@ import { createClient } from "@supabase/supabase-js";
 
 import type { Database } from "@/integrations/supabase/types";
 
-import type { Listing } from "./listings";
+import { isSampleRoom, type Listing } from "./listings";
 import { isMoveOutKind } from "./filters";
 import { isLang, type Lang } from "./i18n";
 import { priceUnitFrom } from "./price-unit";
@@ -154,7 +154,7 @@ export async function loadListings(idOrIds?: string | string[]): Promise<Listing
     sb,
     data.flatMap((r) => (r["photos"] as string[]).filter((p) => !/^https?:\/\//.test(p))),
   );
-  return data.map((r) => ({
+  const rooms = data.map((r) => ({
     id: String(r["id"]),
     owner_id: String(r["owner_id"]),
     owner_name: (r["profiles"] as { display_name?: string } | null)?.display_name ?? "Member",
@@ -162,6 +162,8 @@ export async function loadListings(idOrIds?: string | string[]): Promise<Listing
     owner_org: ownerOrg(r["profiles"] as PublicProfile),
     title: String(r["title"]),
     description: String(r["description"] ?? ""),
+    // The opening board's demo rooms are marked in the title, not in a column.
+    sample: isSampleRoom(String(r["title"] ?? "")),
     city: typeof r["city"] === "string" && r["city"] !== "" ? r["city"] : "Seoul",
     district: String(r["district"]),
     move_in: String(r["move_in"]),
@@ -213,6 +215,10 @@ export async function loadListings(idOrIds?: string | string[]): Promise<Listing
       description: t.description,
     })),
   }));
+  // The board never shows a sample room: a visitor reads the real offer or an
+  // honest empty board, never a room nobody rents. A link to one still opens
+  // (the id query above), where the page says it is an example.
+  return ids && ids.length > 0 ? rooms : rooms.filter((room) => !room.sample);
 }
 
 /** A listing's own words, for translating it without signing its photos. */
@@ -273,7 +279,7 @@ export async function loadActiveListingEntries(limit = 2000): Promise<ListingEnt
     const sb = publicClient();
     const { data, error } = await sb
       .from("listings")
-      .select("id, created_at")
+      .select("id, title, created_at")
       .eq("status", "active")
       .order("created_at", { ascending: false })
       .limit(limit);
@@ -281,10 +287,12 @@ export async function loadActiveListingEntries(limit = 2000): Promise<ListingEnt
       console.warn("[listings] sitemap load failed", error.message);
       return [];
     }
-    return (data ?? []).map((r) => ({
-      id: String((r as Record<string, unknown>)["id"]),
-      created_at: String((r as Record<string, unknown>)["created_at"] ?? ""),
-    }));
+    return (data ?? [])
+      .filter((r) => !isSampleRoom(String((r as Record<string, unknown>)["title"] ?? "")))
+      .map((r) => ({
+        id: String((r as Record<string, unknown>)["id"]),
+        created_at: String((r as Record<string, unknown>)["created_at"] ?? ""),
+      }));
   } catch (error) {
     console.warn("[listings] sitemap load failed", error);
     return [];

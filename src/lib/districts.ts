@@ -44,6 +44,11 @@ const AREA_DISTRICTS: Record<string, District[]> = {
     { name: "청룡동", lat: 37.4761, lng: 126.9508 },
     { name: "낙성대동", lat: 37.4767, lng: 126.9623 },
   ],
+  "Dongjak · Chung-Ang/Soongsil": [
+    { name: "상도동", lat: 37.5026, lng: 126.9477 },
+    { name: "흑석동", lat: 37.5088, lng: 126.9617 },
+    { name: "노량진동", lat: 37.5132, lng: 126.942 },
+  ],
   "Seongdong · Seongsu": [
     { name: "성수동", lat: 37.5445, lng: 127.0557 },
     { name: "서울숲", lat: 37.5443, lng: 127.0374 },

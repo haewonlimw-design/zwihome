@@ -65,7 +65,8 @@ export const it: Record<TKey, string> = {
     "Trova affitti temporanei in tutta la Seul per città, date, affitto e registrazione di residenza in un unico posto.",
 
   "ai.title": "✨ Cerca con una frase",
-  "ai.placeholder": "Uno studio a Seul sotto i 700 ₩ da febbraio, registrazione di residenza possibile",
+  "ai.placeholder":
+    "Uno studio a Seul sotto i 700 ₩ da febbraio, registrazione di residenza possibile",
   "ai.search": "Trova",
   "ai.searching": "Sto leggendo la tua frase…",
   "ai.applied": "Filtri impostati dalla tua frase. Controllali qui sotto.",
@@ -132,7 +133,7 @@ export const it: Record<TKey, string> = {
     "Il riempimento automatico con IA funziona fino a 10 volte all'ora. Riprova più tardi o compila il modulo da solo.",
   "results.empty": "Nessuna stanza corrisponde ancora a questi filtri",
   "results.emptyBody":
-    "Allarga la fascia di affitto o togli un filtro: ogni giorno vengono pubblicate stanze nuove.",
+    "Allarga la fascia di affitto o togli un filtro: le stanze nuove compaiono qui appena un host ne pubblica una.",
   "results.clear": "Togli i filtri",
   "results.list": "Elenco",
   "results.map": "Mappa",
@@ -724,19 +725,19 @@ export const it: Record<TKey, string> = {
   "card.featured": "Featured",
   "featured.heading": "⭐ Evidenza Featured",
   "launch.badge": "🎁 Evento di lancio di dicembre",
-  "launch.title": "₩10 in cima, gratis",
+  "launch.title": "₩10,000 in cima, gratis",
   "launch.body":
-    "Pubblica la tua stanza a dicembre: due pass da 7 giorni (valore ₩10) arrivano automaticamente sul tuo account. Un tocco e la stanza resta una settimana in cima.",
+    "Pubblica la tua stanza a dicembre: due pass da 7 giorni (valore ₩10,000) arrivano automaticamente sul tuo account. Un tocco e la stanza resta una settimana in cima.",
   "launch.gift":
-    "In più, estrazione di una carta regalo Amazon.de da ₩20 (estrazione il 2 gennaio).",
+    "In più, estrazione di una e-gift card Starbucks da ₩20.000 (estrazione il 2 gennaio).",
   "launch.until": "Primi 30 host · fino al 31 dicembre",
   "launch.spotsGone": "Tutti e 30 i posti del lancio sono occupati.",
-  "launch.price": "₩5 / 7 giorni (pagamento in arrivo)",
+  "launch.price": "₩5,000 / 7 giorni (pagamento in arrivo)",
   "launch.cta": "Pubblica una stanza e partecipa gratis",
   "launch.seePasses": "Vedi i miei pass",
   "launch.claimed": "Stai partecipando. Due pass gratuiti sono sul tuo account.",
   "launch.claimHint": "Pubblica una stanza e i due pass arrivano da soli.",
-  "launch.passHeld": "🎟️ Pass da 7 giorni (valore ₩5) — ne hai {n}",
+  "launch.passHeld": "🎟️ Pass da 7 giorni (valore ₩5,000) — ne hai {n}",
   "launch.passNone": "Hai usato entrambi i pass del lancio.",
   "launch.passSoldOut": "Tutti e 30 i posti del lancio sono occupati.",
   "launch.usePass": "Usa 1 pass — 7 giorni in cima",

@@ -489,9 +489,12 @@ export function FilterBar({ filters }: { filters: Filters }) {
       ) : (
         // Kept in the page while closed so the form is always there to open
         // instantly, and so the page works without a modal on a large screen.
+        // It opens to the right of the button: anchored the other way round, a
+        // 640px panel above a button near the page's left edge ran off the
+        // screen and the area list could not be reached.
         <div
           className={cn(
-            "absolute right-0 top-[calc(100%+10px)] z-50 max-h-[min(80vh,calc(100vh-7rem))] w-[640px] max-w-[calc(100vw-3rem)] overflow-y-auto rounded-3xl border border-line bg-popover p-5 text-foreground shadow-float",
+            "absolute left-0 top-[calc(100%+10px)] z-50 max-h-[min(80vh,calc(100vh-7rem))] w-[640px] max-w-[calc(100vw-3rem)] overflow-y-auto rounded-3xl border border-line bg-popover p-5 text-foreground shadow-float",
             !open && "hidden",
           )}
         >

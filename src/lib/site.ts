@@ -5,7 +5,7 @@
  * `og:image`, a robots.txt sitemap line — is built from here, so moving to
  * another domain is one edit and no page keeps pointing at an old host.
  */
-export const SITE_URL = "https://zwihome.netlify.app";
+export const SITE_URL = "https://zwihome.zwihome-kr.workers.dev";
 
 /**
  * Zwihome opens without a contribution button: the Seoul board is a beta and

@@ -122,15 +122,15 @@ export const vi: Record<TKey, string> = {
   "term.anmeldungHint":
     "đăng ký cư trú là đăng ký tạm trú ở phòng đăng ký thành phố. Cần xác nhận của chủ nhà (Wohnungsgeberbestätigung), và cho thuê lại không phải lúc nào cũng được phép.",
   "term.warmHint": "Đã gồm phí: tổng tiền hàng tháng đã gồm điện nước và phí quản lý.",
-  "term.kaltHint":
-    "Chưa gồm phí: tiền thuê nhà; số bạn trả là tổng đã gồm phí.",
+  "term.kaltHint": "Chưa gồm phí: tiền thuê nhà; số bạn trả là tổng đã gồm phí.",
 
   "results.count": "{n} phòng",
   "results.countOne": "1 phòng",
   "post.aiQuota":
     "Tự động điền bằng AI chạy tối đa 10 lần một giờ. Thử lại sau hoặc tự điền biểu mẫu.",
   "results.empty": "Chưa có phòng nào khớp với bộ lọc này",
-  "results.emptyBody": "Hãy mở rộng khoảng giá hoặc bỏ một bộ lọc — phòng mới được đăng mỗi ngày.",
+  "results.emptyBody":
+    "Hãy mở rộng khoảng giá hoặc bỏ một bộ lọc — phòng mới sẽ hiện ở đây ngay khi có người đăng.",
   "results.clear": "Xóa bộ lọc",
   "results.list": "Danh sách",
   "results.map": "Bản đồ",
@@ -708,18 +708,19 @@ export const vi: Record<TKey, string> = {
   "card.featured": "Featured",
   "featured.heading": "⭐ Đẩy tin Featured",
   "launch.badge": "🎁 Sự kiện ra mắt tháng 12",
-  "launch.title": "₩10 đưa tin lên đầu, miễn phí",
+  "launch.title": "₩10,000 đưa tin lên đầu, miễn phí",
   "launch.body":
-    "Đăng phòng của bạn trong tháng 12: hai lượt đẩy 7 ngày (trị giá ₩10) sẽ tự động vào tài khoản — chỉ một lần nhấn là phòng đứng đầu bảng một tuần.",
-  "launch.gift": "Ngoài ra còn bốc thăm thẻ quà tặng Amazon.de ₩20 (bốc thăm ngày 2 tháng 1).",
+    "Đăng phòng của bạn trong tháng 12: hai lượt đẩy 7 ngày (trị giá ₩10,000) sẽ tự động vào tài khoản — chỉ một lần nhấn là phòng đứng đầu bảng một tuần.",
+  "launch.gift":
+    "Ngoài ra còn bốc thăm thẻ quà tặng điện tử Starbucks trị giá ₩20.000 (bốc thăm ngày 2 tháng 1).",
   "launch.until": "30 chủ nhà đầu tiên · đến 31 tháng 12",
   "launch.spotsGone": "Đã hết 30 suất ra mắt.",
-  "launch.price": "₩5 / 7 ngày (thanh toán sắp có)",
+  "launch.price": "₩5,000 / 7 ngày (thanh toán sắp có)",
   "launch.cta": "Đăng phòng và tham gia miễn phí",
   "launch.seePasses": "Xem lượt đẩy của tôi",
   "launch.claimed": "Bạn đã tham gia. Hai lượt đẩy miễn phí đang ở trong tài khoản.",
   "launch.claimHint": "Đăng một phòng là hai lượt đẩy tự động xuất hiện.",
-  "launch.passHeld": "🎟️ Phiếu đẩy 7 ngày (trị giá ₩5) — còn {n}",
+  "launch.passHeld": "🎟️ Phiếu đẩy 7 ngày (trị giá ₩5,000) — còn {n}",
   "launch.passNone": "Bạn đã dùng hết hai phiếu ra mắt.",
   "launch.passSoldOut": "Đã hết 30 suất ra mắt.",
   "launch.usePass": "Dùng 1 phiếu — 7 ngày ở đầu bảng",

@@ -123,8 +123,7 @@ export const pt: Record<TKey, string> = {
   "term.anmeldungHint":
     "A registro de residência é o registro de residência na prefeitura. Precisa da confirmação do locador (Wohnungsgeberbestätigung), e uma sublocação nem sempre permite.",
   "term.warmHint": "Com despesas: o total mensal com contas e despesas incluídas.",
-  "term.kaltHint":
-    "Sem despesas: o aluguel do imóvel; o que você paga é o total com despesas.",
+  "term.kaltHint": "Sem despesas: o aluguel do imóvel; o que você paga é o total com despesas.",
 
   "results.count": "{n} quartos",
   "results.countOne": "1 quarto",
@@ -132,7 +131,7 @@ export const pt: Record<TKey, string> = {
     "O preenchimento automático com IA funciona até 10 vezes por hora. Tente mais tarde ou preencha o formulário você mesmo.",
   "results.empty": "Ainda não há quartos com esses filtros",
   "results.emptyBody":
-    "Amplie a faixa de aluguel ou remova um filtro — novos quartos são publicados todos os dias.",
+    "Amplie a faixa de aluguel ou remova um filtro — quartos novos aparecem aqui assim que alguém publica um.",
   "results.clear": "Limpar filtros",
   "results.list": "Lista",
   "results.map": "Mapa",
@@ -214,7 +213,8 @@ export const pt: Record<TKey, string> = {
   "detail.safety1": "Veja o quarto pessoalmente ou por videochamada.",
   "detail.safety2": "Assine um contrato de sublocação antes de pagar caução.",
   "detail.safety3": "Nunca pague por Western Union, cartão-presente ou criptomoeda.",
-  "detail.safety4": "A registro de residência exige a permissão escrita do locador (Untermieterlaubnis).",
+  "detail.safety4":
+    "A registro de residência exige a permissão escrita do locador (Untermieterlaubnis).",
   "detail.share": "Compartilhar",
   "detail.shareCopy": "Copiar texto de compartilhamento",
   "detail.shareCopied": "Copiado! Cole onde quiser.",
@@ -243,7 +243,8 @@ export const pt: Record<TKey, string> = {
   "contact.clicksOne": "1 clique no contato",
 
   "message.title": "Enviar mensagem ao anunciante",
-  "message.hint": "Pergunte sobre horários de visita e registro de residência. Nunca envie dinheiro adiantado.",
+  "message.hint":
+    "Pergunte sobre horários de visita e registro de residência. Nunca envie dinheiro adiantado.",
   "message.placeholder": "Olá, o quarto ainda está disponível?…",
   "message.send": "Enviar",
   "message.sending": "Enviando…",
@@ -721,19 +722,19 @@ export const pt: Record<TKey, string> = {
   "card.featured": "Featured",
   "featured.heading": "⭐ Destaque Featured",
   "launch.badge": "🎁 Evento de lançamento de dezembro",
-  "launch.title": "₩10 de destaque no topo, grátis",
+  "launch.title": "₩10,000 de destaque no topo, grátis",
   "launch.body":
-    "Publique o seu próprio quarto em dezembro: dois passes de 7 dias (no valor de ₩10) entram automaticamente na sua conta — um toque deixa o quarto uma semana no topo da lista.",
+    "Publique o seu próprio quarto em dezembro: dois passes de 7 dias (no valor de ₩10,000) entram automaticamente na sua conta — um toque deixa o quarto uma semana no topo da lista.",
   "launch.gift":
-    "Além disso, sorteio de um cartão-presente de ₩20 na Amazon.de (sorteio a 2 de janeiro).",
+    "Além disso, sorteio de um cartão-presente eletrônico Starbucks de ₩20.000 (sorteio a 2 de janeiro).",
   "launch.until": "Primeiros 30 anfitriões · até 31 de dezembro",
   "launch.spotsGone": "As 30 vagas do lançamento estão preenchidas.",
-  "launch.price": "₩5 / 7 dias (pagamento em breve)",
+  "launch.price": "₩5,000 / 7 dias (pagamento em breve)",
   "launch.cta": "Publicar um quarto e participar grátis",
   "launch.seePasses": "Ver os meus passes",
   "launch.claimed": "Está a participar. Dois passes grátis estão na sua conta.",
   "launch.claimHint": "Publique um quarto e os dois passes aparecem automaticamente.",
-  "launch.passHeld": "🎟️ Passe de 7 dias (vale ₩5) — restam {n}",
+  "launch.passHeld": "🎟️ Passe de 7 dias (vale ₩5,000) — restam {n}",
   "launch.passNone": "Você já usou os dois passes do lançamento.",
   "launch.passSoldOut": "As 30 vagas do lançamento foram preenchidas.",
   "launch.usePass": "Usar 1 passe — 7 dias no topo",

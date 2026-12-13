@@ -64,6 +64,16 @@ export type Listing = {
   translations: { lang: Lang; title: string; description: string }[];
 };
 
+/**
+ * The opening board's demo rooms are marked in their title — `[샘플] …` or
+ * `[Sample] …` — because the table has no sample column. The board and the
+ * sitemap leave them out, and a visitor who opens one by link is told it is an
+ * example instead of being offered a contact form for a room nobody rents.
+ */
+export function isSampleRoom(title: string): boolean {
+  return /^\s*\[\s*(샘플|sample)\s*\]/i.test(title);
+}
+
 export const listingsQuery = queryOptions({
   queryKey: ["listings"],
   queryFn: () => fetchListings(),

@@ -22,7 +22,7 @@ describe("the intro a visitor copies for an outside host", () => {
       `Hallo! Ich habe dein Zimmer auf Zwihome (${url}) gefunden — ist es noch frei?`,
     );
     expect(contactIntroMessage("ko", ROOM)).toBe(
-      `안녕하세요! Zwihome(${url})에서 방 보고 연락드려요 — 아직 입주 가능할까요?`,
+      `안녕하세요! 쯔비홈(${url})에서 방 보고 연락드려요 — 아직 입주 가능할까요?`,
     );
     expect(contactIntroMessage("zh", ROOM)).toBe(
       `你好！我在 Zwihome (${url}) 上看到你的房间，请问现在还可以租吗？`,

@@ -27,6 +27,7 @@ describe("Seoul area catalogue", () => {
       "Seongdong · Seongsu",
       "Yongsan · Itaewon",
       "Gwanak · SNU",
+      "Dongjak · Chung-Ang/Soongsil",
       "Songpa · Jamsil",
       "Yeongdeungpo · Yeouido",
       "Gwangjin · Konkuk",
@@ -91,6 +92,11 @@ describe("Seoul area catalogue", () => {
   it("offers the neighbourhoods of a chosen area", () => {
     expect(districtOptions("Mapo · Hongdae/Sinchon")).toContain("서교동");
     expect(districtOptions("Seongbuk · Anam/KU")).toContain("안암동");
+    expect(districtOptions("Dongjak · Chung-Ang/Soongsil")).toEqual([
+      "상도동",
+      "흑석동",
+      "노량진동",
+    ]);
     expect(districtOptions(null)).toEqual([]);
   });
 

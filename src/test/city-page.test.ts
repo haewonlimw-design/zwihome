@@ -19,7 +19,12 @@ const ANAM = findCity("Seongbuk · Anam/KU")!;
 const GANGNAM = findCity("Gangnam")!;
 
 const ROOMS = [
-  { city: "Mapo · Hongdae/Sinchon", anmeldung: "yes", rent_warm: 650000, price_unit: "month" as const },
+  {
+    city: "Mapo · Hongdae/Sinchon",
+    anmeldung: "yes",
+    rent_warm: 650000,
+    price_unit: "month" as const,
+  },
   {
     city: "Mapo · Hongdae/Sinchon",
     anmeldung: "negotiable",
@@ -38,7 +43,7 @@ const ROOMS = [
 describe("Seoul area landing pages", () => {
   it("gives every covered area one page, and no two the same address", () => {
     expect(CITY_PAGES).toHaveLength(CITIES.length);
-    expect(CITY_PAGES).toHaveLength(18);
+    expect(CITY_PAGES).toHaveLength(19);
     const slugs = CITY_PAGES.map((page) => page.slug);
     expect(new Set(slugs).size).toBe(CITY_PAGES.length);
     for (const page of CITY_PAGES) {
@@ -49,6 +54,7 @@ describe("Seoul area landing pages", () => {
     expect(slugs).toContain("seongbuk-anam-ku");
     expect(slugs).toContain("jongno-hyehwa");
     expect(slugs).toContain("gwanak-snu");
+    expect(slugs).toContain("dongjak-chung-ang-soongsil");
   });
 
   it("reads an address back to its area, accepting a shorter spelling", () => {
@@ -178,12 +184,12 @@ describe("sitemap", () => {
       loc: `${SITE_URL}/listings/abc`,
       lastmod: "2026-12-12",
     });
-    expect(SITE_URL).toBe("https://zwihome.netlify.app");
+    expect(SITE_URL).toBe("https://zwihome.zwihome-kr.workers.dev");
 
     const xml = renderSitemap(entries);
     expect(xml).toContain('xmlns:xhtml="http://www.w3.org/1999/xhtml"');
     expect(xml).toContain(
-      '<xhtml:link rel="alternate" hreflang="ko" href="https://zwihome.netlify.app/city/gangnam?lang=ko"/>',
+      '<xhtml:link rel="alternate" hreflang="ko" href="https://zwihome.zwihome-kr.workers.dev/city/gangnam?lang=ko"/>',
     );
     expect(xml).not.toContain("getzwi.de");
     expect(xml).toContain("<lastmod>2026-12-12</lastmod>");

@@ -4,14 +4,15 @@ import { LANG_LOCALE, type Lang } from "./i18n";
 /**
  * December's launch event, in the numbers every screen quotes.
  *
- * A boost is one week at €5. Paid checkout is not wired yet, so the launch
- * hands the first 30 hosts two free passes each (€10 worth); a pass is one tap
+ * A boost is one week at ₩5,000. Paid checkout is not wired yet, so the launch
+ * hands the first 30 hosts two free passes each (₩10,000 worth); a pass is one tap
  * and adds seven days, so two taps keep a room on top for a fortnight.
  *
  * "The first 30 hosts" are the hosts the passes were *given* to — one row per
  * host in `featured_launch_claims`, granted when they publish their own room
  * or receive one from the operator — not the hosts who happened to tap a pass.
  */
+/** The German board's euro price for the same week; the Seoul screens quote ₩5,000 in `launch.price`. */
 export const FEATURED_PRICE_EUR = 5;
 export const FEATURED_DAYS = 7;
 export const LAUNCH_HOST_LIMIT = 30;

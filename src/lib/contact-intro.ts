@@ -24,7 +24,7 @@ export function listingLink(id: string, origin: string = SITE_ORIGIN): string {
 const INTRO: Record<Lang, (url: string) => string> = {
   en: (url) => `Hi! I saw your room on Zwihome (${url}) — is it still available?`,
   de: (url) => `Hallo! Ich habe dein Zimmer auf Zwihome (${url}) gefunden — ist es noch frei?`,
-  ko: (url) => `안녕하세요! Zwihome(${url})에서 방 보고 연락드려요 — 아직 입주 가능할까요?`,
+  ko: (url) => `안녕하세요! 쯔비홈(${url})에서 방 보고 연락드려요 — 아직 입주 가능할까요?`,
   zh: (url) => `你好！我在 Zwihome (${url}) 上看到你的房间，请问现在还可以租吗？`,
   ja: (url) => `こんにちは！Zwihome（${url}）でお部屋を見て連絡しました。まだ空いていますか？`,
   es: (url) => `¡Hola! Vi tu habitación en Zwihome (${url}) — ¿sigue disponible?`,

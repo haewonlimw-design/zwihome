@@ -122,7 +122,7 @@ export const uz: Record<TKey, string> = {
     "AI orqali avtto-toʻldirish soatiga 10 martagacha ishlaydi. Keyinroq yana urinib koʻring yoki formani oʻzingiz toʻldiring.",
   "results.empty": "Bu filtrlarga mos xonalar topilmadi",
   "results.emptyBody":
-    "Ijara narxi oraligʻini kengaytiring yoki filtrni olib tashlang — har kuni yangi xonalar qoʻshiladi.",
+    "Ijara narxi oraligʻini kengaytiring yoki filtrni olib tashlang — yangi xona joylanganda shu yerda koʻrinadi.",
   "results.clear": "Filtrlarni tozalash",
   "results.list": "Roʻyxat",
   "results.map": "Xarita",
@@ -710,17 +710,18 @@ export const uz: Record<TKey, string> = {
   "launch.badge": "🎁 Dekabr oyi ochilish tadbiri",
   "launch.title": "Top joylashuv uchun ₩10, bepul",
   "launch.body":
-    "Dekabr oyida oʻz xonangizni joylashtiring va ikkita 7 kunlik boost pass (₩10 qiymatida) avtomatik ravishda hisobingizga tushadi — bir bosish orqali xonani bir hafta davomida e'lonlar taxtasining yuqori qismiga qaytara olasiz.",
-  "launch.gift": "Shuningdek, ₩20 li Amazon.de sovg'a kartasi lotereyasi (2-yanvarda o'tkaziladi).",
+    "Dekabr oyida oʻz xonangizni joylashtiring va ikkita 7 kunlik boost pass (₩10,000 qiymatida) avtomatik ravishda hisobingizga tushadi — bir bosish orqali xonani bir hafta davomida e'lonlar taxtasining yuqori qismiga qaytara olasiz.",
+  "launch.gift":
+    "Shuningdek, ₩20 000 lik Starbucks elektron sovg'a kartasi lotereyasi (2-yanvarda o'tkaziladi).",
   "launch.until": "Birinchi 30 ta uy egasi · 31-dekabrgacha",
   "launch.spotsGone": "Barcha 30 ta maxsus o‘rinlar band qilindi.",
-  "launch.price": "₩5 / 7 kun (toʻlov tizimi tez orada qoʻshiladi)",
+  "launch.price": "₩5,000 / 7 kun (toʻlov tizimi tez orada qoʻshiladi)",
   "launch.cta": "Xona joylash — bepul qoʻshilish",
   "launch.seePasses": "Chiptalarimni koʻrish",
   "launch.claimed":
     "Siz roʻyxatdasiz. Hisobingizga ikkita bepul targʻibot (boost) chiptasi qoʻshildi.",
   "launch.claimHint": "Xona joylashtiring va ikkita chiptangiz avtomatik ravishda paydo boʻladi.",
-  "launch.passHeld": "🎟️ 7 kunlik targʻibot chiptasi (qiymati ₩5) — {n} ta qoldi",
+  "launch.passHeld": "🎟️ 7 kunlik targʻibot chiptasi (qiymati ₩5,000) — {n} ta qoldi",
   "launch.passNone": "Siz boshlangʻich chiptalaringizning ikkalasini ham ishlatib boʻldingiz.",
   "launch.passSoldOut": "Barcha 30 ta maxsus oʻrinlar band qilindi.",
   "launch.usePass": "1 ta chiptani ishlatish — 7 kun yuqorida turadi",

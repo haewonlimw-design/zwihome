@@ -65,7 +65,8 @@ export const es: Record<TKey, string> = {
     "Encuentra alquileres temporales en toda Seúl por ciudad, fechas, alquiler y registro de residencia en un solo lugar.",
 
   "ai.title": "✨ Búscalo con una frase",
-  "ai.placeholder": "Un estudio en Seúl por menos de 700 ₩ desde febrero, con registro de residencia",
+  "ai.placeholder":
+    "Un estudio en Seúl por menos de 700 ₩ desde febrero, con registro de residencia",
   "ai.search": "Buscar cuartos",
   "ai.searching": "Leyendo tu frase…",
   "ai.applied": "Filtros aplicados desde tu frase. Revísalos abajo.",
@@ -75,7 +76,8 @@ export const es: Record<TKey, string> = {
     "La búsqueda con IA funciona tres veces por hora para invitados y diez para miembros. Inténtalo más tarde o usa los filtros.",
   "ai.unavailable":
     "La búsqueda por frase no está disponible ahora mismo. Usa los filtros de abajo: ciudad, fechas, alquiler y registro de residencia están todos ahí.",
-  "ai.hint": "Basta con una frase: ciudad, alquiler, fechas, registro de residencia, tipo de habitación.",
+  "ai.hint":
+    "Basta con una frase: ciudad, alquiler, fechas, registro de residencia, tipo de habitación.",
 
   "dates.openEnded": "Sin fecha de fin",
   "dates.tbd": "Fecha de fin por confirmar",
@@ -122,8 +124,7 @@ export const es: Record<TKey, string> = {
   "term.anmeldungHint":
     "La registro de residencia es el registro de residencia en el ayuntamiento. Necesita la confirmación del casero (confirmación del arrendador) y en un subarriendo no siempre es posible.",
   "term.warmHint": "Con gastos: el total mensual con suministros y gastos incluidos.",
-  "term.kaltHint":
-    "Sin gastos: el alquiler del inmueble; lo que pagas es el total con gastos.",
+  "term.kaltHint": "Sin gastos: el alquiler del inmueble; lo que pagas es el total con gastos.",
 
   "results.count": "{n} habitaciones",
   "results.countOne": "1 habitación",
@@ -131,7 +132,7 @@ export const es: Record<TKey, string> = {
     "El rellenado automático con IA funciona hasta 10 veces por hora. Inténtalo más tarde o rellena el formulario tú mismo.",
   "results.empty": "Todavía no hay habitaciones con estos filtros",
   "results.emptyBody":
-    "Amplía el rango de alquiler o quita un filtro: cada día se publican habitaciones nuevas.",
+    "Amplía el rango de alquiler o quita un filtro: las habitaciones nuevas aparecen aquí en cuanto alguien publica una.",
   "results.clear": "Quitar filtros",
   "results.list": "Lista",
   "results.map": "Mapa",
@@ -213,7 +214,8 @@ export const es: Record<TKey, string> = {
   "detail.safety1": "Visita la habitación en persona o por videollamada.",
   "detail.safety2": "Firma un contrato de subarriendo antes de pagar una fianza.",
   "detail.safety3": "Nunca pagues por Western Union, tarjetas regalo o criptomonedas.",
-  "detail.safety4": "La registro de residencia requiere el permiso escrito del casero (permiso escrito del arrendador).",
+  "detail.safety4":
+    "La registro de residencia requiere el permiso escrito del casero (permiso escrito del arrendador).",
   "detail.share": "Compartir",
   "detail.shareCopy": "Copiar texto para compartir",
   "detail.shareCopied": "¡Copiado! Pégalo donde quieras.",
@@ -598,7 +600,8 @@ export const es: Record<TKey, string> = {
   "admin.transferSearchPlaceholder": "Correo o nombre",
   "admin.transferSearchEmpty":
     "Los miembros más recientes aparecen primero. Escribe un nombre o un correo para acotar.",
-  "admin.transferNoMatch": "Ningún miembro coincide. Puede que aún no se haya registrado en Zwihome.",
+  "admin.transferNoMatch":
+    "Ningún miembro coincide. Puede que aún no se haya registrado en Zwihome.",
   "admin.transferClearContact": "Quitar el contacto externo y abrir el chat de Zwihome",
   "admin.transferClearContactHint":
     "Al quitar el contacto externo, los visitantes escriben al nuevo anfitrión dentro de Zwihome.",
@@ -671,7 +674,8 @@ export const es: Record<TKey, string> = {
     "Avísame por correo cuando llegue un mensaje nuevo (como máximo uno por conversación cada 10 minutos).",
   "verify.chatOn": "Los correos de chat están activados",
   "verify.chatOff": "Los correos de chat están desactivados",
-  "verify.chatNotReady": "Los correos de chat aún no se envían. El mensaje sigue llegando a Zwihome.",
+  "verify.chatNotReady":
+    "Los correos de chat aún no se envían. El mensaje sigue llegando a Zwihome.",
   "verify.chatError": "No se ha podido guardar ese ajuste.",
 
   "city.title": "{city}: alquiler temporal y subarriendo — Zwihome",
@@ -723,18 +727,19 @@ export const es: Record<TKey, string> = {
   "card.featured": "Featured",
   "featured.heading": "⭐ Impulso Featured",
   "launch.badge": "🎁 Evento de lanzamiento de diciembre",
-  "launch.title": "₩10 de primer puesto, gratis",
+  "launch.title": "₩10,000 de primer puesto, gratis",
   "launch.body":
-    "Publica tu propia habitación en diciembre y dos pases de 7 días (valor de ₩10) llegarán a tu cuenta automáticamente: con un toque, la habitación sube una semana a lo más alto.",
-  "launch.gift": "Además, sorteo de una tarjeta regalo de ₩20 en Amazon.de (sorteo el 2 de enero).",
+    "Publica tu propia habitación en diciembre y dos pases de 7 días (valor de ₩10,000) llegarán a tu cuenta automáticamente: con un toque, la habitación sube una semana a lo más alto.",
+  "launch.gift":
+    "Además, sorteo de una tarjeta regalo electrónica de Starbucks de ₩20.000 (sorteo el 2 de enero).",
   "launch.until": "Primeros 30 anfitriones · hasta el 31 de diciembre",
   "launch.spotsGone": "Las 30 plazas del lanzamiento están ocupadas.",
-  "launch.price": "₩5 / 7 días (pago próximamente)",
+  "launch.price": "₩5,000 / 7 días (pago próximamente)",
   "launch.cta": "Publicar habitación y participar gratis",
   "launch.seePasses": "Ver mis pases",
   "launch.claimed": "Ya participas. Tienes dos pases gratis en tu cuenta.",
   "launch.claimHint": "Publica una habitación y tus dos pases aparecerán automáticamente.",
-  "launch.passHeld": "🎟️ Pase de 7 días (valor ₩5) — te quedan {n}",
+  "launch.passHeld": "🎟️ Pase de 7 días (valor ₩5,000) — te quedan {n}",
   "launch.passNone": "Ya has usado tus dos pases del lanzamiento.",
   "launch.passSoldOut": "Las 30 plazas del lanzamiento están ocupadas.",
   "launch.usePass": "Usar 1 pase — 7 días arriba",
