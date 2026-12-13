@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 /**
  * Language switch: it changes the UI language and the board you browse.
  *
- * Twelve languages do not fit in one row of buttons on a phone, so the switch
+ * Fifteen languages do not fit in one row of buttons on a phone, so the switch
  * has two shapes: a native select on small screens (the phone's own picker,
  * which never overflows) and a button that opens a two-column list on larger
  * ones. Both write the same choice.
@@ -36,7 +36,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
 
   return (
     <div ref={box} className={cn("relative shrink-0", className)}>
-      {/* The phone's own picker: no row of twelve buttons to overflow. */}
+      {/* The phone's own picker: no row of fifteen buttons to overflow. */}
       <select
         aria-label={t("footer.language")}
         value={lang}

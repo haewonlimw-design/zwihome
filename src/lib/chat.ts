@@ -40,8 +40,17 @@ export function detectTextLang(text: string): Lang {
   // Kana is what tells Japanese apart from a Chinese message written in kanji.
   const kana = (text.match(/\p{Script=Hiragana}|\p{Script=Katakana}/gu) ?? []).length;
   const devanagari = (text.match(/[\u0900-\u097F]/g) ?? []).length;
+  const cyrillic = (text.match(/[\u0400-\u04FF]/g) ?? []).length;
   if (kana >= 3 && kana >= han / 2) return "ja";
-  if (devanagari > 0 && devanagari >= hangul + han) return "hi";
+  if (devanagari > 0 && devanagari >= hangul + han) {
+    // Nepali and Hindi share Devanagari; the words decide between them.
+    const nepali = (text.match(/छन्|छु|छैन|हुन्छ|गर्नु|गर्न|लागि|पनि|कोठा|भाडा|महिना|देखि|सम्म/gu) ?? [])
+      .length;
+    const hindi = (text.match(/हैं|है|नहीं|किराया|महीना|कमरा|लिए|में|और|की|का|के/gu) ?? [])
+      .length;
+    return nepali > hindi ? "ne" : "hi";
+  }
+  if (cyrillic > 0 && cyrillic >= hangul + han + devanagari) return "mn";
   if (hangul === 0 && han === 0) return "en";
   if (hangul >= han) return "ko";
   return "zh";

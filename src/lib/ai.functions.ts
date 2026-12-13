@@ -24,7 +24,23 @@ import {
   type SentenceSearchResult,
 } from "./fallback-search";
 
-const LANGS = ["ko", "en", "zh", "de", "ja", "es", "fr", "it", "pt", "tr", "vi", "hi"] as const;
+const LANGS = [
+  "ko",
+  "en",
+  "vi",
+  "zh",
+  "uz",
+  "ne",
+  "mn",
+  "ja",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "tr",
+  "pt",
+  "hi",
+] as const;
 const LANG_NAME = {
   ko: "Korean",
   en: "English",
@@ -38,6 +54,9 @@ const LANG_NAME = {
   tr: "Turkish",
   vi: "Vietnamese",
   hi: "Hindi",
+  uz: "Uzbek (Latin script)",
+  ne: "Nepali",
+  mn: "Mongolian (Cyrillic script)",
 } as const;
 
 /** The form fields as the post form reads them; see `listing-parse.ts` for the tolerance. */

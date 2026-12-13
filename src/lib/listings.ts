@@ -87,13 +87,69 @@ export function localized(l: Listing, lang: Lang, showOriginal = false) {
 }
 
 export function formatDate(iso: string, lang: Lang): string {
+  const date = new Date(`${iso}T00:00:00Z`);
+  const own = ownDate(date, lang, true);
+  if (own) return own;
   const locale = LANG_LOCALE[lang];
-  return new Date(`${iso}T00:00:00Z`).toLocaleDateString(locale, {
+  return date.toLocaleDateString(locale, {
     day: "numeric",
     month: "short",
     year: "numeric",
     timeZone: "UTC",
   });
+}
+
+/**
+ * Dates for the three languages whose month names a browser does not always
+ * carry: Chromium falls back to the system locale (a Korean "1월 2일" on a
+ * Nepali page) or prints a pattern letter ("M01" in Uzbek). Their own tables
+ * spell the date the way the rest of the page does.
+ */
+const OWN_MONTHS: Partial<Record<Lang, string[]>> = {
+  uz: ["yan", "fev", "mar", "apr", "may", "iyun", "iyul", "avg", "sen", "okt", "noy", "dek"],
+  ne: [
+    "जनवरी",
+    "फेब्रुअरी",
+    "मार्च",
+    "अप्रिल",
+    "मे",
+    "जुन",
+    "जुलाई",
+    "अगस्ट",
+    "सेप्टेम्बर",
+    "अक्टोबर",
+    "नोभेम्बर",
+    "डिसेम्बर",
+  ],
+};
+
+const NEPALI_DIGITS = ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"];
+
+/** A number in the digits the language prints: Nepali writes its own. */
+function ownNumber(value: number, lang: Lang): string {
+  const text = String(value);
+  if (lang !== "ne") return text;
+  return text.replace(/\d/g, (digit) => NEPALI_DIGITS[Number(digit)] ?? digit);
+}
+
+/** The date in the language's own words, or null for a language Intl handles. */
+function ownDate(date: Date, lang: Lang, withYear: boolean): string | null {
+  if (lang === "mn") {
+    const day = `${date.getUTCMonth() + 1}-р сарын ${date.getUTCDate()}`;
+    return withYear ? `${date.getUTCFullYear()} оны ${day}` : day;
+  }
+  const months = OWN_MONTHS[lang];
+  if (!months) return null;
+  const month = months[date.getUTCMonth()] ?? "";
+  if (lang === "uz") {
+    return withYear
+      ? `${date.getUTCDate()}-${month}, ${date.getUTCFullYear()}`
+      : `${date.getUTCDate()}-${month}`;
+  }
+  const day = ownNumber(date.getUTCDate(), lang);
+  return withYear
+    ? `${month} ${day}, ${ownNumber(date.getUTCFullYear(), lang)}`
+    : `${month} ${day}`;
 }
 
 /**
@@ -114,8 +170,11 @@ export function stayLabel(
 
 /** A day and month without the year, for the one-line metadata under a card. */
 export function shortDate(iso: string, lang: Lang): string {
+  const date = new Date(`${iso}T00:00:00Z`);
+  const own = ownDate(date, lang, false);
+  if (own) return own;
   const locale = LANG_LOCALE[lang];
-  return new Date(`${iso}T00:00:00Z`).toLocaleDateString(locale, {
+  return date.toLocaleDateString(locale, {
     day: "numeric",
     month: "short",
     timeZone: "UTC",

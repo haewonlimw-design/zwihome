@@ -48,7 +48,7 @@ export function fixedEntries(): SitemapEntry[] {
 
 /**
  * One entry per city, carrying every language version and the x-default, so a
- * crawler reads these as one page in twelve languages rather than twelve copies
+ * crawler reads these as one page in fifteen languages rather than fifteen copies
  * of one page.
  */
 export function cityEntries(): SitemapEntry[] {

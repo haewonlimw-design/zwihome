@@ -672,7 +672,7 @@ export const tr: Record<TKey, string> = {
   "city.intro":
     "Aşağıdaki tüm odaları {city} şehrinde kiralayan kişi Zwihome'ye ekledi. Kendi dilinde oku, sonra ev sahibine yaz — Zwihome komisyon da depozito da almaz.",
   "city.introEmpty":
-    "{city} şehrinde şu anda Zwihome'de oda yok. Zwihome, kısa süreli kiralama ilanlarını on iki dilde toplar — bir uyarı kaydet, {city} şehrindeki sıradaki oda gelen kutuna gelsin.",
+    "{city} şehrinde şu anda Zwihome'de oda yok. Zwihome, kısa süreli kiralama ilanlarını on beş dilde toplar — bir uyarı kaydet, {city} şehrindeki sıradaki oda gelen kutuna gelsin.",
   "city.roomsHeading": "{city} şehrinde şu anki odalar",
   "city.statRooms": "{n} oda",
   "city.statRoomsOne": "1 oda",

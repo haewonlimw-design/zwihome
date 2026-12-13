@@ -24,13 +24,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "서울 단기 전대 매물을 홍대·신촌·안암·강남·성수 등 지역과 날짜, 관리비 포함 총액, 전입신고 가능 여부로 한눈에. 12개 언어, 세입자 수수료 0원.",
+          "서울 단기 전대 매물을 홍대·신촌·안암·강남·성수 등 지역과 날짜, 관리비 포함 총액, 전입신고 가능 여부로 한눈에. 15개 언어, 세입자 수수료 0원.",
       },
       { property: "og:title", content: "Zwihome — Seoul Sublets. In Your Language." },
       {
         property: "og:description",
         content:
-          "Seoul sublets by area, dates, all-in monthly total and residence registration — in twelve languages, with no tenant fee.",
+          "Seoul sublets by area, dates, all-in monthly total and residence registration — in fifteen languages, with no tenant fee.",
       },
     ],
   }),

@@ -143,6 +143,37 @@ export const CHAT_MAIL: Record<Lang, ChatMailStrings> = {
     safety: "कमरा खुद देखने से पहले पैसे न भेजें। Zwihome कभी भुगतान या डिपॉज़िट नहीं लेता।",
     sign: "Zwihome — जर्मनी में Zwischenmiete",
   },
+  uz: {
+    subject: "Yangi xabar",
+    intro: "Zwihome'da sizga yangi xabar keldi.",
+    reply: "Zwihome'da javob berish",
+    manage:
+      "Bu xatlarni to'xtatish uchun hisobingizdagi chat pochta ogohlantirishlarini o'chiring.",
+    manageCta: "Ogohlantirish sozlamalari",
+    safety:
+      "Xonani shaxsan ko'rmasdan turib pul yubormang. Zwihome hech qachon to'lov yoki depozitni o'z qo'liga olmaydi.",
+    sign: "Zwihome — Seulda qisqa muddatli ijara",
+  },
+  ne: {
+    subject: "नयाँ सन्देश",
+    intro: "Zwihome मा तपाईंका लागि नयाँ सन्देश आएको छ।",
+    reply: "Zwihome मा जवाफ दिनुहोस्",
+    manage: "यी इमेल बन्द गर्न खातामा च्याट इमेल सूचना बन्द गर्नुहोस्।",
+    manageCta: "सूचना सेटिङ",
+    safety:
+      "कोठा आफैं नदेखी कसैलाई पैसा नपठाउनुहोस्। Zwihome ले कहिल्यै भुक्तानी वा धरौटी लिँदैन।",
+    sign: "Zwihome — सियोलमा छोटो अवधिको सबलेट",
+  },
+  mn: {
+    subject: "Шинэ мессеж",
+    intro: "Zwihome дээр танд шинэ мессеж ирлээ.",
+    reply: "Zwihome дээр хариулах",
+    manage: "Эдгээр имэйлийг зогсоохын тулд бүртгэл дэх чат имэйл сэрүүлгийг унтраана уу.",
+    manageCta: "Сэрүүлгийн тохиргоо",
+    safety:
+      "Өрөөг биеэр үзэхээсээ өмнө хэзээ ч мөнгө бүү явуулаарай. Zwihome төлбөр, барьцаа мөнгийг хэзээ ч хариуцдаггүй.",
+    sign: "Zwihome — Сөүл дэх богино хугацааны дэд түрээс",
+  },
 };
 
 export type ChatEmailInput = {

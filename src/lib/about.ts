@@ -1,5 +1,5 @@
 /**
- * What `/about` and `/contact` say, in the twelve board languages.
+ * What `/about` and `/contact` say, in the fifteen board languages.
  *
  * Only facts are written down — who runs Zwihome, why it exists, what it does
  * not do — because an about page that oversells is the first thing a suspicious
@@ -46,7 +46,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "서울에 몇 달 살 방을 구하려면 커뮤니티 여러 곳을 동시에 읽고, 아직 익숙하지 않은 언어로 글을 쓰고, 화면 너머의 사람이 정말 그 사람인지 짐작해야 합니다. 같은 방이 여러 곳에 올라오고, 괜찮은 글은 새 글에 밀려 사라집니다.",
           "쯔비홈은 그 글들을 게시판 하나에 모읍니다. 세입자에게는 수수료를 받지 않고, 방을 내놓는 사람과 들어가는 사람이 중개인 없이 직접 만나도록 합니다.",
-          "매물은 열두 개 언어로 번역되어 읽는 사람의 언어로 보입니다. 월세는 관리비까지 포함한 총액으로 보여 주고, 전입신고·외국인등록이 가능한지도 매물마다 표시합니다.",
+          "매물은 열다섯 개 언어로 번역되어 읽는 사람의 언어로 보입니다. 월세는 관리비까지 포함한 총액으로 보여 주고, 전입신고·외국인등록이 가능한지도 매물마다 표시합니다.",
         ],
       },
       {
@@ -76,7 +76,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "Finding a room for a few months in Seoul means reading several communities at once, writing in a language you are still learning, and guessing whether the person behind the screen is who they say they are. The same room is posted in several places, and good posts vanish under new ones.",
           "Zwihome puts those posts on one board. Tenants pay no fee, and the person offering the room meets the person taking it directly, with no broker in between.",
-          "Every room is translated into twelve languages and shown in the reader's own. The rent is the all-in monthly total, utilities included, and each room says whether residence registration (전입신고) and alien registration are possible.",
+          "Every room is translated into fifteen languages and shown in the reader's own. The rent is the all-in monthly total, utilities included, and each room says whether residence registration (전입신고) and alien registration are possible.",
         ],
       },
       {
@@ -105,7 +105,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "在首尔找几个月的房子，要同时看好几个社区、用还不熟练的语言写消息，还要猜屏幕那边的人是不是本人。同一间房出现在好几个地方，好的帖子很快被新帖淹没。",
           "Zwihome 把这些帖子集中到一个信息板。租客不需要付手续费，房东和租客直接联系，没有中间人。",
-          "每条房源都会翻译成十二种语言，并用读者的语言显示。租金显示为含管理费的每月总额，每条房源都标注能否办理迁入申报和外国人登录。",
+          "每条房源都会翻译成十五种语言，并用读者的语言显示。租金显示为含管理费的每月总额，每条房源都标注能否办理迁入申报和外国人登录。",
         ],
       },
       {
@@ -135,7 +135,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "Ein Zimmer für ein paar Monate in Seoul zu finden heißt: mehrere Communities gleichzeitig lesen, in einer Sprache schreiben, die man noch lernt, und raten, ob die Person hinter dem Bildschirm die ist, für die sie sich ausgibt.",
           "Zwihome legt diese Anzeigen auf ein Board. Mieter zahlen keine Gebühr, und wer das Zimmer anbietet, trifft die Person, die es nimmt, direkt — ohne Makler dazwischen.",
-          "Jedes Zimmer wird in zwölf Sprachen übersetzt und in der Sprache der Leserin gezeigt. Die Miete ist der Monatsbetrag inklusive Nebenkosten, und jedes Zimmer sagt, ob Wohnsitzmeldung (전입신고) und Ausländerregistrierung möglich sind.",
+          "Jedes Zimmer wird in fünfzehn Sprachen übersetzt und in der Sprache der Leserin gezeigt. Die Miete ist der Monatsbetrag inklusive Nebenkosten, und jedes Zimmer sagt, ob Wohnsitzmeldung (전입신고) und Ausländerregistrierung möglich sind.",
         ],
       },
       {
@@ -149,7 +149,8 @@ const about: Record<Lang, InfoDoc> = {
   },
   ja: {
     title: "Zwihome について",
-    intro: "Zwihome はソウルの短期サブレットを一か所に集めた無料の掲示板です。会社ではなく、一人の学生が作って運営しています。",
+    intro:
+      "Zwihome はソウルの短期サブレットを一か所に集めた無料の掲示板です。会社ではなく、一人の学生が作って運営しています。",
     outro: "ソウルでの暮らしが少し楽になればうれしいです。ありがとうございます。— W",
     sections: [
       {
@@ -164,7 +165,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "ソウルで数か月の部屋を探すには、複数のコミュニティを同時に読み、まだ慣れない言語で書き、画面の向こうの人が本人かどうかを推し量る必要があります。同じ部屋がいくつもの場所に載り、良い投稿は新しい投稿に埋もれます。",
           "Zwihome はそれらの投稿を一つの掲示板にまとめます。借りる人は手数料なし、貸す人と借りる人が仲介者なしで直接やり取りします。",
-          "各物件は十二言語に翻訳され、読む人の言語で表示されます。家賃は管理費込みの毎月総額で、転入届・外国人登録が可能かどうかも物件ごとに表示します。",
+          "各物件は十五言語に翻訳され、読む人の言語で表示されます。家賃は管理費込みの毎月総額で、転入届・外国人登録が可能かどうかも物件ごとに表示します。",
         ],
       },
       {
@@ -178,7 +179,8 @@ const about: Record<Lang, InfoDoc> = {
   },
   es: {
     title: "Sobre Zwihome",
-    intro: "Zwihome es un tablón gratuito de subarriendos cortos en Seúl, creado y mantenido por un estudiante, no por una empresa.",
+    intro:
+      "Zwihome es un tablón gratuito de subarriendos cortos en Seúl, creado y mantenido por un estudiante, no por una empresa.",
     outro: "Espero que te haga la vida en Seúl un poco más fácil. ¡Gracias! — W",
     sections: [
       {
@@ -193,7 +195,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "Buscar una habitación por unos meses en Seúl significa leer varias comunidades a la vez, escribir en un idioma que aún estás aprendiendo y adivinar si la persona al otro lado es quien dice ser.",
           "Zwihome reúne esos anuncios en un solo tablón. Quien alquila no paga comisión y quien ofrece la habitación habla directamente con quien la toma, sin intermediarios.",
-          "Cada anuncio se traduce a doce idiomas y se muestra en el idioma del lector. La renta es el total mensual con gastos incluidos y cada anuncio indica si es posible el registro de residencia (전입신고) y el de extranjeros.",
+          "Cada anuncio se traduce a quince idiomas y se muestra en el idioma del lector. La renta es el total mensual con gastos incluidos y cada anuncio indica si es posible el registro de residencia (전입신고) y el de extranjeros.",
         ],
       },
       {
@@ -207,7 +209,8 @@ const about: Record<Lang, InfoDoc> = {
   },
   fr: {
     title: "À propos de Zwihome",
-    intro: "Zwihome est un tableau gratuit de sous-locations courtes à Séoul, créé et tenu par un étudiant, pas par une entreprise.",
+    intro:
+      "Zwihome est un tableau gratuit de sous-locations courtes à Séoul, créé et tenu par un étudiant, pas par une entreprise.",
     outro: "J'espère que cela rendra ton séjour à Séoul un peu plus simple. Merci ! — W",
     sections: [
       {
@@ -222,7 +225,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "Chercher une chambre pour quelques mois à Séoul, c'est lire plusieurs communautés en même temps, écrire dans une langue qu'on apprend encore et deviner si la personne derrière l'écran est bien celle qu'elle prétend être.",
           "Zwihome réunit ces annonces sur un seul tableau. Le locataire ne paie pas de frais et la personne qui propose la chambre rencontre directement celle qui la prend, sans intermédiaire.",
-          "Chaque annonce est traduite en douze langues et s'affiche dans la langue du lecteur. Le loyer est le total mensuel, charges comprises, et chaque annonce indique si la déclaration de résidence (전입신고) et l'enregistrement des étrangers sont possibles.",
+          "Chaque annonce est traduite en quinze langues et s'affiche dans la langue du lecteur. Le loyer est le total mensuel, charges comprises, et chaque annonce indique si la déclaration de résidence (전입신고) et l'enregistrement des étrangers sont possibles.",
         ],
       },
       {
@@ -236,7 +239,8 @@ const about: Record<Lang, InfoDoc> = {
   },
   it: {
     title: "Informazioni su Zwihome",
-    intro: "Zwihome è una bacheca gratuita per subaffitti brevi a Seul, creata e gestita da uno studente, non da un'azienda.",
+    intro:
+      "Zwihome è una bacheca gratuita per subaffitti brevi a Seul, creata e gestita da uno studente, non da un'azienda.",
     outro: "Spero che ti renda il soggiorno a Seul un po' più semplice. Grazie! — W",
     sections: [
       {
@@ -251,7 +255,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "Cercare una stanza per qualche mese a Seul significa leggere più community insieme, scrivere in una lingua che stai ancora imparando e indovinare se chi sta dall'altra parte è davvero chi dice di essere.",
           "Zwihome raccoglie quegli annunci in un'unica bacheca. Chi affitta non paga commissioni e chi offre la stanza incontra direttamente chi la prende, senza intermediari.",
-          "Ogni annuncio è tradotto in dodici lingue e mostrato nella lingua del lettore. L'affitto è il totale mensile spese incluse e ogni stanza indica se sono possibili la registrazione di residenza (전입신고) e quella per stranieri.",
+          "Ogni annuncio è tradotto in quindici lingue e mostrato nella lingua del lettore. L'affitto è il totale mensile spese incluse e ogni stanza indica se sono possibili la registrazione di residenza (전입신고) e quella per stranieri.",
         ],
       },
       {
@@ -265,7 +269,8 @@ const about: Record<Lang, InfoDoc> = {
   },
   pt: {
     title: "Sobre o Zwihome",
-    intro: "O Zwihome é um mural gratuito de sublocação curta em Seul, criado e mantido por um estudante, não por uma empresa.",
+    intro:
+      "O Zwihome é um mural gratuito de sublocação curta em Seul, criado e mantido por um estudante, não por uma empresa.",
     outro: "Espero que deixe sua vida em Seul um pouco mais fácil. Obrigado! — W",
     sections: [
       {
@@ -280,7 +285,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "Procurar um quarto por alguns meses em Seul significa ler várias comunidades ao mesmo tempo, escrever num idioma que ainda está aprendendo e adivinhar se a pessoa do outro lado é quem diz ser.",
           "O Zwihome reúne esses anúncios num só mural. Quem aluga não paga taxa e quem oferece o quarto fala direto com quem vai morar, sem intermediário.",
-          "Cada anúncio é traduzido para doze idiomas e exibido no idioma do leitor. O aluguel é o total mensal com despesas incluídas e cada quarto indica se é possível o registro de residência (전입신고) e o de estrangeiros.",
+          "Cada anúncio é traduzido para quinze idiomas e exibido no idioma do leitor. O aluguel é o total mensal com despesas incluídas e cada quarto indica se é possível o registro de residência (전입신고) e o de estrangeiros.",
         ],
       },
       {
@@ -294,7 +299,8 @@ const about: Record<Lang, InfoDoc> = {
   },
   tr: {
     title: "Zwihome hakkında",
-    intro: "Zwihome, Seul'deki kısa süreli kiralamaları bir araya getiren ücretsiz bir ilan panosudur; bir şirket değil, bir öğrenci tarafından yapılıp yönetiliyor.",
+    intro:
+      "Zwihome, Seul'deki kısa süreli kiralamaları bir araya getiren ücretsiz bir ilan panosudur; bir şirket değil, bir öğrenci tarafından yapılıp yönetiliyor.",
     outro: "Seul'deki zamanını biraz kolaylaştırmasını umuyorum. Teşekkürler! — W",
     sections: [
       {
@@ -309,7 +315,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "Seul'de birkaç aylık oda aramak, aynı anda birkaç topluluğu okumak, hâlâ öğrendiğin bir dilde yazmak ve ekranın öbür tarafındakinin gerçekten o kişi olup olmadığını tahmin etmek demek.",
           "Zwihome bu ilanları tek bir panoda toplar. Kiracı ücret ödemez; odayı veren ile alan aracısız doğrudan görüşür.",
-          "Her ilan on iki dile çevrilir ve okuyanın dilinde görünür. Kira, aidat dahil aylık toplamdır ve her oda ikamet kaydı (전입신고) ile yabancı kaydının mümkün olup olmadığını söyler.",
+          "Her ilan on beş dile çevrilir ve okuyanın dilinde görünür. Kira, aidat dahil aylık toplamdır ve her oda ikamet kaydı (전입신고) ile yabancı kaydının mümkün olup olmadığını söyler.",
         ],
       },
       {
@@ -323,7 +329,8 @@ const about: Record<Lang, InfoDoc> = {
   },
   vi: {
     title: "Về Zwihome",
-    intro: "Zwihome là bảng tin miễn phí cho thuê lại ngắn hạn ở Seoul, do một sinh viên tự làm và vận hành, không phải công ty.",
+    intro:
+      "Zwihome là bảng tin miễn phí cho thuê lại ngắn hạn ở Seoul, do một sinh viên tự làm và vận hành, không phải công ty.",
     outro: "Mong rằng nó giúp thời gian ở Seoul của bạn nhẹ nhàng hơn một chút. Cảm ơn! — W",
     sections: [
       {
@@ -338,7 +345,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "Tìm phòng vài tháng ở Seoul nghĩa là đọc nhiều cộng đồng cùng lúc, viết bằng ngôn ngữ còn đang học và đoán xem người phía bên kia có đúng là họ không.",
           "Zwihome gom những tin đó vào một bảng. Người thuê không mất phí, người cho thuê gặp trực tiếp người thuê, không qua trung gian.",
-          "Mỗi tin được dịch sang mười hai ngôn ngữ và hiển thị theo ngôn ngữ người đọc. Tiền thuê là tổng mỗi tháng đã gồm phí quản lý, và mỗi phòng ghi rõ có thể đăng ký cư trú (전입신고) và đăng ký người nước ngoài hay không.",
+          "Mỗi tin được dịch sang mười lăm ngôn ngữ và hiển thị theo ngôn ngữ người đọc. Tiền thuê là tổng mỗi tháng đã gồm phí quản lý, và mỗi phòng ghi rõ có thể đăng ký cư trú (전입신고) và đăng ký người nước ngoài hay không.",
         ],
       },
       {
@@ -352,7 +359,8 @@ const about: Record<Lang, InfoDoc> = {
   },
   hi: {
     title: "Zwihome के बारे में",
-    intro: "Zwihome सियोल में छोटी अवधि के सबलेट के लिए एक मुफ़्त नोटिस बोर्ड है, जिसे किसी कंपनी ने नहीं, एक छात्र ने बनाया और चलाया है।",
+    intro:
+      "Zwihome सियोल में छोटी अवधि के सबलेट के लिए एक मुफ़्त नोटिस बोर्ड है, जिसे किसी कंपनी ने नहीं, एक छात्र ने बनाया और चलाया है।",
     outro: "उम्मीद है यह सियोल में आपका समय थोड़ा आसान बनाएगा। धन्यवाद! — W",
     sections: [
       {
@@ -367,7 +375,7 @@ const about: Record<Lang, InfoDoc> = {
         paragraphs: [
           "सियोल में कुछ महीनों का कमरा ढूँढने का मतलब है कई समुदायों को एक साथ पढ़ना, ऐसी भाषा में लिखना जो अभी सीख रहे हैं, और अंदाज़ा लगाना कि स्क्रीन के पार वाला व्यक्ति वही है जो कहता है।",
           "Zwihome उन पोस्टों को एक बोर्ड पर लाता है। किरायेदार को कोई शुल्क नहीं, और कमरा देने वाला सीधे लेने वाले से बात करता है, बीच में कोई दलाल नहीं।",
-          "हर कमरा बारह भाषाओं में अनूदित होकर पढ़ने वाले की भाषा में दिखता है। किराया मेंटेनेंस सहित मासिक कुल है, और हर कमरा बताता है कि निवास पंजीकरण (전입신고) और विदेशी पंजीकरण संभव है या नहीं।",
+          "हर कमरा पंद्रह भाषाओं में अनूदित होकर पढ़ने वाले की भाषा में दिखता है। किराया मेंटेनेंस सहित मासिक कुल है, और हर कमरा बताता है कि निवास पंजीकरण (전입신고) और विदेशी पंजीकरण संभव है या नहीं।",
         ],
       },
       {
@@ -379,12 +387,104 @@ const about: Record<Lang, InfoDoc> = {
       },
     ],
   },
+  uz: {
+    title: "Zwihome haqida",
+    intro:
+      "Zwihome — Seuldagi qisqa muddatli qisman ijaraga beriladigan uylar uchun bepul eʼlonlar taxtasi boʻlib, kompaniya tomonidan emas, bir talaba tomonidan yasalgan va yuritiladi.",
+    outro: "Umid qilamanki, bu Seuldagi vaqtingizni biroz osonlashtiradi. Rahmat! — W",
+    sections: [
+      {
+        heading: "Zwihome ortida kim turibdi",
+        paragraphs: [
+          "Salom, men W. Berlinda musiqa yoʻnalishida oʻqiyman, bir necha oyga xona topishga ketgan vaqt musiqa mashgʻulotlarimchalik koʻp vaqtimni oldi. Doʻstlarimning Seulda xuddi shunday muammoga duch kelishini koʻrganim uchun ham bu eʼlonlar taxtasi yaratilgan.",
+          "Zwihomeʼning ofisi ham, jamoasi ham yoʻq. Uni oʻzim rejalashtirdim, yasadim va oʻzim yuritib turibman — sayt kichik va qoidalari qisqa ekanligining sababi ham shunda.",
+        ],
+      },
+      {
+        heading: "U nima maqsadda yaratilgan",
+        paragraphs: [
+          "Seulda bir necha oyga xona topish bir vaqtning oʻzida bir nechta jamoat sahifalarini oʻqishni, hali oʻrganayotgan tilingizda yozishni va ekran ortidagi odam oʻzi aytgan kishi ekanligini taxmin qilishni anglatadi. Xuddi shu xona bir nechta joyga joylashtiriladi va yaxshi eʼlonlar yangilari ostida koʻrinmay qoladi.",
+          "Zwihome bu eʼlonlarni bitta taxtaga toʻplaydi. Ijarachilar hech qanday haq toʻlamaydi va xonani taklif qilayotgan kishi uni olayotgan kishi bilan vositachisiz, toʻgʻridan-toʻgʻri uchrashadi.",
+          "Har bir xona oʻn besh tilga tarjima qilinib, oʻquvchining oʻz tilida koʻrsatiladi. Ijara haqi — kommunal xizmatlar qoʻshilgan holda oylik umumiy summa boʻlib, har bir xonada turar joyni roʻyxatdan oʻtkazish (전입신고) va chet ellik sifatida roʻyxatdan oʻtish mumkinligi koʻrsatilgan.",
+        ],
+      },
+      {
+        heading: "Zwihome nima qilmaydi",
+        paragraphs: [
+          "Zwihome vositachi ham emas, biron bir shartnomaning tarafi ham emas. U hech qanday haq yoki depozit olmaydi, ijara toʻlovlarini hech qachon boshqarmaydi, xonalarni tekshirmaydi va eʼlonlarga kafolat bermaydi. Kelishuv faqat xonani taklif qiluvchi va uni oluvchi shaxs oʻrtasida boʻladi.",
+          "Iltimos, kimgadir pul yuborishdan oldin xavfsizlik qoidalarini oʻqing. Oldindan talab qilinadigan depozit, xonani koʻrmasdan turib toʻlov qilish va pochta orqali vaʼda qilingan kalitlar odatiy firibgarliklardir.",
+        ],
+      },
+    ],
+  },
+  ne: {
+    title: "Zwihome को बारेमा",
+    intro:
+      "Zwihome सियोलमा छोटो अवधिको सबलेट को लागि एउटा नि:शुल्क नोटिस बोर्ड हो, जसलाई कुनै कम्पनीले नभई एक विद्यार्थीले बनाएर सञ्चालन गरेका हुन्।",
+    outro: "यसले सियोलमा तपाईंको समय केही सजिलो बनाउनेछ भन्ने आशा गर्छु। धन्यवाद! — W",
+    sections: [
+      {
+        heading: "Zwihome को पछाडि को हुनुहुन्छ",
+        paragraphs: [
+          "नमस्कार, म W हुँ। म बर्लिनमा संगीत अध्ययन गर्छु, र केही महिनाको लागि कोठा खोज्दा अभ्यास गरे जत्तिकै समय लाग्यो। सियोलमा साथीहरूले पनि उस्तै समस्या भोगिरहेको देखेर यो बोर्ड बनेको हो।",
+          "Zwihome को कुनै अफिस र टिम छैन। मैले नै यसको योजना बनाएको हुँ, बनाएको हुँ र आफैं चलाइरहेको छु — त्यसैले यो साइट सानो छ र नियमहरू पनि छोटकरी छन्।",
+        ],
+      },
+      {
+        heading: "यो किन छ",
+        paragraphs: [
+          "सियोलमा केही महिनाको लागि कोठा खोज्नु भनेको एकैपटक धेरै समुदायहरू पढ्नु, तपाईंले सिकिरहनुभएको भाषामा लेख्नु र पर्दा पछाडिको मान्छे उसले भने जस्तै हो कि होइन भनेर अनुमान गर्नु हो। एउटै कोठा धेरै ठाउँमा पोस्ट गरिएको हुन्छ, र राम्रा पोस्टहरू नयाँ पोस्टहरूको तल हराउँछन्।",
+          "Zwihome ले ती पोस्टहरूलाई एउटै बोर्डमा राख्छ। भाडामा बस्नेहरूले कुनै शुल्क तिर्नुपर्दैन, र कोठा दिने व्यक्तिले कोठा लिने व्यक्तिलाई बीचमा कोही दलाल बिना सीधै भेट्छ।",
+          "प्रत्येक कोठा पन्ध्रवटा भाषामा अनुवाद गरिएको हुन्छ र पाठकको आफ्नै भाषामा देखाइन्छ। भाडा भनेको युटिलिटीसहितको कुल मासिक रकम हो, र प्रत्येक कोठामा बसोबास दर्ता (전입신고) र विदेशी दर्ता सम्भव छ कि छैन भनेर उल्लेख गरिएको हुन्छ।",
+        ],
+      },
+      {
+        heading: "Zwihome ले के गर्दैन",
+        paragraphs: [
+          "Zwihome कुनै दलाल होइन र कुनै पनि सम्झौताको पक्ष पनि होइन। यसले कुनै शुल्क वा धरौटी लिँदैन, भाडाको भुक्तानी कहिल्यै ह्यान्डल गर्दैन, र कोठा निरीक्षण गर्ने वा लिस्टing को ग्यारेन्टी गर्ने काम गर्दैन। सम्झौता कोठा प्रस्ताव गर्ने व्यक्ति र यसलाई लिने व्यक्तिबीच हुन्छ।",
+          "कसैलाई पनि पैसा पठाउनु अघि कृपया सुरक्षा नियमहरू पढ्नुहोस्। पहिले धरौटी मागिनु, कोठा नदेखी पैसा तिर्नु, र हुलाकबाट साँचो पठाइन्छ भन्नु सामान्य ठगीहरू हुन्।",
+        ],
+      },
+    ],
+  },
+  mn: {
+    title: "Zwihome-ийн тухай",
+    intro:
+      "Zwihome бол Сөүл дэх богино хугацааны түрээсийн зар түгээх үнэгүй самбар юм. Компани биш, ганц оюутан өөрөө хийж ажиллуулдаг.",
+    outro:
+      "Энэ нь Сөүлд өнгөрүүлэх цагийг тань бага ч гэсэн хөнгөвчилнө гэж найдаж байна. Баярлалаа! — W",
+    sections: [
+      {
+        heading: "Zwihome-ийн ард хэн байдаг вэ",
+        paragraphs: [
+          "Сайн байна уу, би W байна. Би Берлинд хөгжим судалдаг юм. Хэдхэн сарын байр олох гэдэг хөгжим давтсанаас ч илүү цаг авдаг байсан. Сөүлд найзууд маань яг ижилхэн асуудалтай тулгарч байгааг хараад энэ самбарыг үүсгэсэн юм.",
+          "Zwihome ямар ч оффис, баг хамт олон байхгүй. Би өөрөө төлөвлөж, хийж, мөн өөрөө ажиллуулдаг. Тийм учраас сайт нь жижигхэн, дүрэм нь ч цөөхөн байдаг юм.",
+        ],
+      },
+      {
+        heading: "Яагаад энэ бий болсон бэ",
+        paragraphs: [
+          "Сөүлд хэдхэн сарын хугацаатай байр олохын тулд хэд хэдэн олон нийтийн бүлгэмд зэрэг нэвтэрч, дөнгөж сурч байгаа хэлээрээ бичиж, дэлгэцийн цаана байгаа хүн үнэхээр хэлсэн хүн нь мөн эсэхийг таах хэрэгтэй болдог. Нэг ижил байрыг олон газар байршуулдаг бөгөөд сайн зарууд шинэ заруудын дор дарагдаад алга болчихдог.",
+          "Zwihome эдгээр зарууд нэг самбарт цуглуулдаг. Түрээслэгч ямар ч шимтгэл төлөхгүй бөгөөд байр санал болгож буй хүн түрээслэгчтэйгээ ямар ч зуучлагчгүйгээр шууд холбогддог.",
+          "Өрөө бүрийг арван таван хэл рүү орчуулж, уншигч өөрийнхөө хэлээр үзэх боломжтой. Түрээс нь ашиглалтын зардал багтсан сарын нийт дүн байх ба өрөө бүр дээр оршин суугчдын бүртгэл (전입신고) болон гадаадын иргэний бүртгэл хийлгэх боломжтой эсэхийг бичсэн байдаг.",
+        ],
+      },
+      {
+        heading: "Zwihome-ийн хийдэггүй зүйлс",
+        paragraphs: [
+          "Zwihome бол зуучлагч биш бөгөөд ямар нэгэн гэрээний оролцогч тал биш юм. Ямар ч шимтгэл, барьцаа авдаггүй, түрээсийн төлбөрийг хэзээ ч зохицуулдаггүй бөгөөд өрөөг шалгаж үздэггүй, жагсаалтыг баталгаажуулдаггүй. Тохиролцоо нь зөвхөн байр санал болгож буй хүн болон түүнийг авч буй хүний хооронд явагдана.",
+          "Хэнд ч мөнгө явуулахаасаа өмнө аюулгүй байдлын дүрэмтэй танилцана уу. Урьдчилан барьцаа нэхэх, байрыг нь хараагүй байхад төлбөр төлүүлэх, түлхүүрийг шуудангаар явуулна гэж амлах зэрэг нь ердийн л залилангийн арга байдаг.",
+        ],
+      },
+    ],
+  },
 };
 
 const contact: Partial<Record<Lang, InfoDoc>> = {
   ko: {
     title: "쯔비홈에 연락하기",
-    intro: "궁금한 점, 잘못된 매물, 불편한 점을 메일로 알려 주세요. 혼자 운영하지만 가능한 한 빨리 답장합니다.",
+    intro:
+      "궁금한 점, 잘못된 매물, 불편한 점을 메일로 알려 주세요. 혼자 운영하지만 가능한 한 빨리 답장합니다.",
     sections: [
       {
         heading: "메일",
@@ -401,7 +501,8 @@ const contact: Partial<Record<Lang, InfoDoc>> = {
   },
   en: {
     title: "Contact Zwihome",
-    intro: "Write if something is wrong, unclear or missing. It is run by one person, but every mail gets an answer as soon as possible.",
+    intro:
+      "Write if something is wrong, unclear or missing. It is run by one person, but every mail gets an answer as soon as possible.",
     sections: [
       { heading: "Email", paragraphs: [`Operator email: ${OPERATOR.email}`] },
       {

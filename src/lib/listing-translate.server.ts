@@ -36,6 +36,9 @@ const LANG_NAME: Record<Lang, string> = {
   tr: "Turkish",
   vi: "Vietnamese",
   hi: "Hindi",
+  uz: "Uzbek (Latin script)",
+  ne: "Nepali",
+  mn: "Mongolian (Cyrillic script)",
 };
 
 /** Rules every listing translation follows, whatever the language. */

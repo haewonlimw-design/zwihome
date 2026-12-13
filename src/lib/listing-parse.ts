@@ -489,6 +489,18 @@ const VIETNAMESE_WORDS =
 const ENGLISH_WORDS =
   /\b(?:the|and|with|from|until|room|rooms|flat|apartment|rent|deposit|furnished|month|months|available|included|bills|please|message|contact|looking|is|are|for|to|of|my|your|we|you|an|has|have)\b/giu;
 
+const UZBEK_WORDS =
+  /\b(?:va|bilan|uchun|dan|bir|xona|xonalar|kvartira|ijara|ijaraga|narx|narxi|oy|oylik|mebelli|mavjud|hammom|oshxona|yaqin|markaz|kommunal|depozit|shartnoma|qiziqaman|salom|rahmat|manzil|qulay|talaba|bo'sh|boʻsh)\b/giu;
+
+/**
+ * Words that decide Nepali over Hindi when both use Devanagari. Word
+ * boundaries do not work in Devanagari, so these are matched as substrings and
+ * counted.
+ */
+const NEPALI_WORDS =
+  /छन्|छु|छैन|हुन्छ|होला|गर्नु|गर्न|लागि|पनि|कोठा|भाडा|महिना|देखि|सम्म|बसाइँ|साथी|रहेको|भएको/gu;
+const HINDI_WORDS = /हैं|है|नहीं|किराया|महीना|कमरा|लिए|में|और|की|का|के|होता|करने/gu;
+
 /**
  * The language the post itself is written in, for the title and the summary —
  * and for the listing's `language`, so a German room is translated from German
@@ -506,7 +518,16 @@ export function postLanguage(text: string): Lang {
   const kana = text.match(/\p{Script=Hiragana}|\p{Script=Katakana}/gu)?.length ?? 0;
   if (kana >= 3 && kana / letters >= 0.08) return "ja";
   const devanagari = text.match(/[\u0900-\u097f]/gu)?.length ?? 0;
-  if (devanagari / letters >= 0.15) return "hi";
+  if (devanagari / letters >= 0.15) {
+    // Nepali and Hindi share Devanagari; the words, not the script, decide.
+    const nepali = text.match(NEPALI_WORDS)?.length ?? 0;
+    const hindi = text.match(HINDI_WORDS)?.length ?? 0;
+    return nepali > hindi ? "ne" : "hi";
+  }
+  // Mongolian is written in Cyrillic. A post that is mostly Cyrillic is
+  // Mongolian; Russian is not one of the board languages.
+  const cyrillic = text.match(/[\u0400-\u04ff]/gu)?.length ?? 0;
+  if (cyrillic / letters >= 0.15) return "mn";
   const han = text.match(/[\u4e00-\u9fff]/gu)?.length ?? 0;
   if (han / letters >= 0.15) return "zh";
   // Vietnamese writes Latin letters with its own stacked marks; two of them
@@ -525,6 +546,7 @@ export function postLanguage(text: string): Lang {
     ["pt", text.match(PORTUGUESE_WORDS)?.length ?? 0],
     ["tr", text.match(TURKISH_WORDS)?.length ?? 0],
     ["vi", text.match(VIETNAMESE_WORDS)?.length ?? 0],
+    ["uz", text.match(UZBEK_WORDS)?.length ?? 0],
   ];
   const best = scores.reduce((a, b) => (b[1] > a[1] ? b : a));
   if (best[1] >= 2) return best[0];
@@ -553,6 +575,9 @@ const ROOM_LABEL: Record<Lang, Record<ListingRoomType, string>> = {
   tr: { wg: "WG odası", studio: "Stüdyo", flat: "Daire", unknown: "Oda" },
   vi: { wg: "Phòng trong WG", studio: "Studio", flat: "Căn hộ", unknown: "Phòng" },
   hi: { wg: "WG कमरा", studio: "स्टूडियो", flat: "फ़्लैट", unknown: "कमरा" },
+  uz: { wg: "WG xonasi", studio: "Studiya", flat: "Kvartira", unknown: "Xona" },
+  ne: { wg: "शेयर-हाउस कोठा", studio: "स्टुडियो", flat: "फ्ल्याट", unknown: "कोठा" },
+  mn: { wg: "Дундын байрны өрөө", studio: "Студио байр", flat: "Байр", unknown: "Өрөө" },
 };
 
 const MONTH_SHORT: Record<Lang, string[]> = {
@@ -607,6 +632,22 @@ const MONTH_SHORT: Record<Lang, string[]> = {
     "thg 12",
   ],
   hi: ["जन", "फ़र", "मार्च", "अप्रै", "मई", "जून", "जुल", "अग", "सित", "अक्टू", "नव", "दिस"],
+  uz: ["Yan", "Fev", "Mar", "Apr", "May", "Iyun", "Iyul", "Avg", "Sen", "Okt", "Noy", "Dek"],
+  ne: ["जन", "फेब", "मार्च", "अप्रि", "मई", "जुन", "जुल", "अग", "सेप", "अक्टो", "नोभ", "डिस"],
+  mn: [
+    "1-р сар",
+    "2-р сар",
+    "3-р сар",
+    "4-р сар",
+    "5-р сар",
+    "6-р сар",
+    "7-р сар",
+    "8-р сар",
+    "9-р сар",
+    "10-р сар",
+    "11-р сар",
+    "12-р сар",
+  ],
 };
 
 const COMMA: Record<Lang, string> = {
@@ -622,6 +663,9 @@ const COMMA: Record<Lang, string> = {
   tr: ", ",
   vi: ", ",
   hi: ", ",
+  uz: ", ",
+  ne: ", ",
+  mn: ", ",
 };
 
 /** How a headline puts a label in a place: "WG-Zimmer in Berlin", "ベルリンの部屋". */
@@ -638,6 +682,9 @@ const IN_PLACE: Record<Lang, (where: string, label: string) => string> = {
   tr: (where, label) => `${label} · ${where}`,
   vi: (where, label) => `${label} ở ${where}`,
   hi: (where, label) => `${where} में ${label}`,
+  uz: (where, label) => `${where} hududida ${label}`,
+  ne: (where, label) => `${where} मा ${label}`,
+  mn: (where, label) => `${where} дахь ${label}`,
 };
 
 const FROM_WORDS: Record<Lang, (month: string) => string> = {
@@ -653,6 +700,9 @@ const FROM_WORDS: Record<Lang, (month: string) => string> = {
   tr: (month) => `${month} itibaren`,
   vi: (month) => `từ ${month}`,
   hi: (month) => `${month} से`,
+  uz: (month) => `${month} oyidan`,
+  ne: (month) => `${month} देखि`,
+  mn: (month) => `${month}-аас эхлэн`,
 };
 
 // ------------------------------------------------------- clean text out ----
@@ -898,13 +948,18 @@ export function readLanguage(value: unknown): Lang | null {
   if (raw === "turkish" || raw === "türkçe" || raw === "turkce") return "tr";
   if (raw === "vietnamese" || raw === "tiếng việt" || raw === "tieng viet") return "vi";
   if (raw === "hindi" || raw === "हिन्दी" || raw === "हिंदी") return "hi";
+  if (raw === "uzbek" || raw === "oʻzbekcha" || raw === "o'zbekcha" || raw === "ozbekcha")
+    return "uz";
+  if (raw === "nepali" || raw === "नेपाली") return "ne";
+  if (raw === "mongolian" || raw === "монгол" || raw === "mongol") return "mn";
   const base = raw.slice(0, 2);
   if (base === "ko" || base === "kr") return "ko";
   if (base === "zh" || base === "cn") return "zh";
   if (base === "de" || base === "ge") return "de";
   if (base === "ja" || base === "jp") return "ja";
   if (base === "hi") return "hi";
-  if (["en", "es", "fr", "it", "pt", "tr", "vi"].includes(base)) return base as Lang;
+  if (["en", "es", "fr", "it", "pt", "tr", "vi", "uz", "ne", "mn"].includes(base))
+    return base as Lang;
   return null;
 }
 

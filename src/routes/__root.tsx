@@ -83,14 +83,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Seoul sublets in Hongdae, Sinchon, Anam, Gangnam, Seongsu and more — for exchange students and anyone staying a few months, in twelve languages. Utilities-included totals, zero tenant fee.",
+          "Seoul sublets in Hongdae, Sinchon, Anam, Gangnam, Seongsu and more — for exchange students and anyone staying a few months, in fifteen languages. Utilities-included totals, zero tenant fee.",
       },
       { name: "author", content: "Zwihome" },
             { property: "og:title", content: "Zwihome — Seoul Sublets. In Your Language." },
       {
         property: "og:description",
         content:
-          "Seoul sublets in Hongdae, Sinchon, Anam, Gangnam, Seongsu and more — for exchange students and anyone staying a few months, in twelve languages. Utilities-included totals, zero tenant fee.",
+          "Seoul sublets in Hongdae, Sinchon, Anam, Gangnam, Seongsu and more — for exchange students and anyone staying a few months, in fifteen languages. Utilities-included totals, zero tenant fee.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Zwihome" },

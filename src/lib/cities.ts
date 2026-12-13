@@ -49,6 +49,9 @@ type CitySpec = {
  * name in that language, which is what a map pin and a street sign say anyway.
  */
 type OtherNames = {
+  uz?: string;
+  ne?: string;
+  mn?: string;
   ja?: string;
   es?: string;
   fr?: string;
@@ -61,6 +64,8 @@ type OtherNames = {
 
 const OTHER_NAMES: Record<string, OtherNames> = {
   "Mapo · Hongdae/Sinchon": {
+    ne: "मापो · होङ्दे/सिन्चोन",
+    mn: "Мапо · Хондэ/Синчон",
     ja: "麻浦・弘大/新村",
     es: "Mapo · Hongdae/Sinchon",
     fr: "Mapo · Hongdae/Sinchon",
@@ -71,70 +76,104 @@ const OTHER_NAMES: Record<string, OtherNames> = {
     hi: "मापो · होंगदे/सिंचोन",
   },
   "Seodaemun · Yonsei/Ewha": {
+    ne: "सोदेमुन · योन्से/इह्वा",
+    mn: "Содэмун · Ёнсэ/Ихва",
     ja: "西大門・延世/梨花",
     hi: "सोदेमुन · योनसे/ईव्हा",
   },
   "Seongbuk · Anam/KU": {
+    ne: "सोङबुक · अनाम/कोरिया विश्वविद्यालय",
+    mn: "Сонбүг · Анам/Кү",
     ja: "城北・安岩/高麗大",
     hi: "सोंगबुक · अनाम/कोरिया यूनिवर्सिटी",
   },
   "Jongno · Hyehwa": {
+    ne: "जोङ्नो · ह्येह्वा",
+    mn: "Жонно · Хевха",
     ja: "鐘路・恵化",
     hi: "जोंगनो · ह्येह्वा",
   },
   Gangnam: {
+    ne: "गाङ्नाम",
+    mn: "Каннам",
     ja: "江南",
     hi: "गंगनम",
   },
   Seocho: {
+    ne: "सोचो",
+    mn: "Сочхо",
     ja: "瑞草",
     hi: "सोचो",
   },
   "Seongdong · Seongsu": {
+    ne: "सोङ्दोङ · सोङ्सु",
+    mn: "Сонгдун · Сонсу",
     ja: "城東・聖水",
     hi: "सोंगदोंग · सोंगसु",
   },
   "Yongsan · Itaewon": {
+    ne: "योङ्सान · इतेवोन",
+    mn: "Ёнсан · Итэвон",
     ja: "龍山・梨泰院",
     hi: "योंगसान · इतेवोन",
   },
   "Gwanak · SNU": {
+    ne: "ग्वानक · सोल राष्ट्रिय विश्वविद्यालय",
+    mn: "Кванак · Сөүлийн их сургууль",
     ja: "冠岳・ソウル大",
     hi: "ग्वानक · एसएनयू",
   },
   "Songpa · Jamsil": {
+    ne: "सोङ्पा · जाम्सिल",
+    mn: "Сонгпа · Жамшил",
     ja: "松坡・蚕室",
     hi: "सोंगपा · जामसिल",
   },
   "Yeongdeungpo · Yeouido": {
+    ne: "योङ्दुङ्पो · योइदो",
+    mn: "Ёндынпо · Ёыйдо",
     ja: "永登浦・汝矣島",
     hi: "योंगदुंगपो · योइडो",
   },
   "Gwangjin · Konkuk": {
+    ne: "ग्वाङ्जिन · कोन्कुक",
+    mn: "Кванжин · Конкук",
     ja: "広津・建大",
     hi: "ग्वांगजिन · कोंकुक",
   },
   "Jung-gu": {
+    ne: "जुङ-गु",
+    mn: "Чун-гу",
     ja: "中区",
     hi: "जंग-गु",
   },
   Dongdaemun: {
+    ne: "दोङ्देमुन",
+    mn: "Тонгдэмун",
     ja: "東大門",
     hi: "दोंगदेमुन",
   },
   Nowon: {
+    ne: "नोवोन",
+    mn: "Новон",
     ja: "芦原",
     hi: "नोवोन",
   },
   "Gangseo · Hwagok": {
+    ne: "गाङ्सो · ह्वागोक",
+    mn: "Кансо · Хвагок",
     ja: "江西・禾谷",
     hi: "गांगसेओ · ह्वागोक",
   },
   "Guro · Digital": {
+    ne: "गुरो · डिजिटल",
+    mn: "Куро · Дижитал",
     ja: "九老・デジタル",
     hi: "गुरो · डिजिटल",
   },
   "Eunpyeong · Yeonsinnae": {
+    ne: "उन्प्योङ · योन्सिन्ने",
+    mn: "Ынпён · Ёнсиннэ",
     ja: "恩平・延新内",
     hi: "उनप्योंग · योनसिनने",
   },
@@ -195,8 +234,22 @@ const POPULAR_CITY_SPECS: CitySpec[] = [
 const MORE_CITY_SPECS: CitySpec[] = [
   { name: "Gangnam", lat: 37.4979, lng: 127.0276, zoom: 14, ko: "강남", zh: "江南" },
   { name: "Seocho", lat: 37.4837, lng: 127.0324, zoom: 14, ko: "서초", zh: "瑞草" },
-  { name: "Yongsan · Itaewon", lat: 37.5345, lng: 126.9946, zoom: 14, ko: "용산 · 이태원", zh: "龙山 · 梨泰院" },
-  { name: "Songpa · Jamsil", lat: 37.5133, lng: 127.1, zoom: 14, ko: "송파 · 잠실", zh: "松坡 · 蚕室" },
+  {
+    name: "Yongsan · Itaewon",
+    lat: 37.5345,
+    lng: 126.9946,
+    zoom: 14,
+    ko: "용산 · 이태원",
+    zh: "龙山 · 梨泰院",
+  },
+  {
+    name: "Songpa · Jamsil",
+    lat: 37.5133,
+    lng: 127.1,
+    zoom: 14,
+    ko: "송파 · 잠실",
+    zh: "松坡 · 蚕室",
+  },
   {
     name: "Yeongdeungpo · Yeouido",
     lat: 37.5219,
@@ -224,7 +277,14 @@ const MORE_CITY_SPECS: CitySpec[] = [
     ko: "강서 · 화곡",
     zh: "江西 · 禾谷",
   },
-  { name: "Guro · Digital", lat: 37.4954, lng: 126.8874, zoom: 14, ko: "구로 · 디지털", zh: "九老 · 数码" },
+  {
+    name: "Guro · Digital",
+    lat: 37.4954,
+    lng: 126.8874,
+    zoom: 14,
+    ko: "구로 · 디지털",
+    zh: "九老 · 数码",
+  },
   {
     name: "Eunpyeong · Yeonsinnae",
     lat: 37.6191,
@@ -289,15 +349,18 @@ export function findCity(name: string | null | undefined): CityEntry | undefined
 const OTHER_LABEL: Record<Lang, string> = {
   ko: "기타 지역",
   en: "Other",
+  vi: "Khác",
   zh: "其他地区",
-  de: "Andere",
+  uz: "Boshqa hududlar",
+  ne: "अन्य क्षेत्रहरू",
+  mn: "Бусад бүс",
   ja: "その他",
+  de: "Andere",
   es: "Otros",
   fr: "Autre",
   it: "Altro",
   pt: "Outros",
   tr: "Diğer",
-  vi: "Khác",
   hi: "अन्य",
 };
 

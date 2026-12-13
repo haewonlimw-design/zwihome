@@ -680,12 +680,12 @@ export const es: Record<TKey, string> = {
   "city.descriptionOne":
     "Ahora mismo hay una habitación publicada en {city}, por {rent} al mes, con la registro de residencia indicada. Doce idiomas, sin comisiones: escribe directamente al anfitrión.",
   "city.descriptionEmpty":
-    "Ahora mismo no hay ninguna habitación publicada en {city}. Alquiler temporal en doce idiomas: guarda un aviso y recibirás un correo cuando llegue una habitación a {city}.",
+    "Ahora mismo no hay ninguna habitación publicada en {city}. Alquiler temporal en quince idiomas: guarda un aviso y recibirás un correo cuando llegue una habitación a {city}.",
   "city.h1": "Alquiler temporal en {city} · subarriendo",
   "city.intro":
     "Todas las habitaciones de abajo las ha publicado en Zwihome quien las alquila en {city}. Léelas en tu idioma y escribe al anfitrión: Zwihome no cobra comisión ni fianza.",
   "city.introEmpty":
-    "Ahora mismo {city} no tiene habitaciones en Zwihome. Zwihome reúne subarriendo en doce idiomas: guarda un aviso y la próxima habitación en {city} llegará a tu bandeja de entrada.",
+    "Ahora mismo {city} no tiene habitaciones en Zwihome. Zwihome reúne subarriendo en quince idiomas: guarda un aviso y la próxima habitación en {city} llegará a tu bandeja de entrada.",
   "city.roomsHeading": "Habitaciones en {city} ahora",
   "city.statRooms": "{n} habitaciones publicadas",
   "city.statRoomsOne": "1 habitación publicada",

@@ -28,12 +28,16 @@ const INTRO: Record<Lang, (url: string) => string> = {
   zh: (url) => `你好！我在 Zwihome (${url}) 上看到你的房间，请问现在还可以租吗？`,
   ja: (url) => `こんにちは！Zwihome（${url}）でお部屋を見て連絡しました。まだ空いていますか？`,
   es: (url) => `¡Hola! Vi tu habitación en Zwihome (${url}) — ¿sigue disponible?`,
-  fr: (url) => `Bonjour ! J'ai vu votre chambre sur Zwihome (${url}) — est-elle toujours disponible ?`,
+  fr: (url) =>
+    `Bonjour ! J'ai vu votre chambre sur Zwihome (${url}) — est-elle toujours disponible ?`,
   it: (url) => `Ciao! Ho visto la tua stanza su Zwihome (${url}) — è ancora disponibile?`,
   pt: (url) => `Olá! Vi seu quarto no Zwihome (${url}) — ainda está disponível?`,
   tr: (url) => `Merhaba! Odanı Zwihome'de gördüm (${url}) — hâlâ boş mu?`,
   vi: (url) => `Xin chào! Tôi thấy phòng của bạn trên Zwihome (${url}) — phòng còn trống không?`,
   hi: (url) => `नमस्ते! मैंने आपका कमरा Zwihome (${url}) पर देखा — क्या यह अभी भी उपलब्ध है?`,
+  uz: (url) => `Salom! Xonangizni Zwihome'da ko'rdim (${url}) — hali ham mavjudmi?`,
+  ne: (url) => `नमस्कार! मैले तपाईंको कोठा Zwihome (${url}) मा देखेँ — के यो अझै खाली छ?`,
+  mn: (url) => `Сайн байна уу! Би өрөөг чинь Zwihome (${url})-с харсан — одоо ч сул байгаа юу?`,
 };
 
 /**

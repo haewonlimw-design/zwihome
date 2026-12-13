@@ -126,7 +126,7 @@ describe("languages to translate", () => {
 
   it("asks for every other board language when nothing is saved", () => {
     expect(translationTargets(source, [])).toEqual(others("en"));
-    expect(translationTargets(source, [])).toHaveLength(11);
+    expect(translationTargets(source, [])).toHaveLength(14);
   });
 
   it("keeps a real translation and leaves it alone", () => {

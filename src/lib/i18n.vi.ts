@@ -666,12 +666,12 @@ export const vi: Record<TKey, string> = {
   "city.descriptionOne":
     "Hiện có một phòng đang đăng ở {city}, {rent} mỗi tháng, có ghi đăng ký cư trú. Mười hai ngôn ngữ, không phí — nhắn trực tiếp cho chủ nhà.",
   "city.descriptionEmpty":
-    "Hiện chưa có phòng nào đăng ở {city}. Thuê ngắn hạn bằng mười hai ngôn ngữ — lưu thông báo và nhận email khi có phòng ở {city}.",
+    "Hiện chưa có phòng nào đăng ở {city}. Thuê ngắn hạn bằng mười lăm ngôn ngữ — lưu thông báo và nhận email khi có phòng ở {city}.",
   "city.h1": "Phòng thuê ngắn hạn ở {city} · thuê lại ngắn hạn",
   "city.intro":
     "Mọi phòng bên dưới do chính người cho thuê ở {city} đăng trên Zwihome. Đọc bằng ngôn ngữ của bạn rồi nhắn cho chủ nhà — Zwihome không thu phí cũng không giữ tiền cọc.",
   "city.introEmpty":
-    "{city} hiện chưa có phòng trên Zwihome. Zwihome tập hợp thuê lại ngắn hạn bằng mười hai ngôn ngữ — lưu thông báo và phòng tiếp theo ở {city} sẽ vào hộp thư của bạn.",
+    "{city} hiện chưa có phòng trên Zwihome. Zwihome tập hợp thuê lại ngắn hạn bằng mười lăm ngôn ngữ — lưu thông báo và phòng tiếp theo ở {city} sẽ vào hộp thư của bạn.",
   "city.roomsHeading": "Phòng ở {city} hiện tại",
   "city.statRooms": "{n} tin đăng",
   "city.statRoomsOne": "1 tin đăng",

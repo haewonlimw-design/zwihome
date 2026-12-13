@@ -7,7 +7,7 @@ import { fixedEntries, renderSitemap, sitemapEntries } from "@/lib/sitemap";
 import { SITE_URL } from "@/lib/site";
 
 describe("About and Contact text", () => {
-  it("is written in all twelve languages, with sections to read", () => {
+  it("is written in all fifteen languages, with sections to read", () => {
     for (const [name, pages] of [
       ["about", ABOUT],
       ["contact", CONTACT],
@@ -42,7 +42,7 @@ describe("About and Contact text", () => {
       expect(text, lang).not.toMatch(/한스 아이슬러|Hanns Eisler|UdK|HfM/);
       // Every language says it is not an agency and names the residence
       // registration the board marks on each room.
-      expect(text, lang).toMatch(/중개|broker|Makler|中介|仲介|agencia|agence|agenzia|intermedi|aracı|môi giới|दलाल/i);
+      expect(text, lang).toMatch(/중개|broker|Makler|中介|仲介|agencia|agence|agenzia|intermedi|aracı|môi giới|दलाल|vositachi|зууч/i);
       expect(text, lang).toMatch(/전입신고|residence registration|Wohnsitzmeldung|迁入申报|転入届|registro de residencia|déclaration de résidence|registrazione di residenza|registro de residência|ikamet|đăng ký cư trú|निवास पंजीकरण/i);
     }
   });
@@ -54,23 +54,26 @@ describe("About and Contact text", () => {
     for (const lang of LANGS) expect(ABOUT[lang].outro, lang).toContain("W");
   });
 
-  it("says in all twelve languages that posts are translated into twelve, and that tenants pay no fee", () => {
+  it("says in all fifteen languages that posts are translated into fifteen, and that tenants pay no fee", () => {
     // What the page has to carry: the automatic translation of a post into the
     // reader's language, the host's choice to keep a room in its own words, and
     // the paid identity check planned for people without a school or work mail.
     const words: Record<Lang, { translate: RegExp; fee: RegExp; twelve: RegExp }> = {
-      ko: { translate: /번역/, fee: /수수료/, twelve: /열두 개/ },
-      en: { translate: /translat/i, fee: /fee/i, twelve: /twelve/i },
-      zh: { translate: /翻译/, fee: /费/, twelve: /十二/ },
-      de: { translate: /übersetz/i, fee: /Gebühr/, twelve: /zwölf/ },
-      ja: { translate: /翻訳/, fee: /手数料/, twelve: /十二/ },
-      es: { translate: /traduc/i, fee: /comisión/, twelve: /doce/ },
-      fr: { translate: /tradui/i, fee: /frais/, twelve: /douze/ },
-      it: { translate: /tradot|traduc/i, fee: /commission|spes/, twelve: /dodici/ },
-      pt: { translate: /traduz/i, fee: /taxa|comiss/, twelve: /doze/ },
-      tr: { translate: /çevri/i, fee: /ücret/, twelve: /on iki/ },
-      vi: { translate: /dịch/i, fee: /phí/, twelve: /mười hai/ },
-      hi: { translate: /अनुवाद|अनूदित/, fee: /शुल्क|फ़ीस/, twelve: /बारह/ },
+      ko: { translate: /번역/, fee: /수수료/, twelve: /열다섯 개/ },
+      en: { translate: /translat/i, fee: /fee/i, twelve: /fifteen/i },
+      zh: { translate: /翻译/, fee: /费/, twelve: /十五/ },
+      de: { translate: /übersetz/i, fee: /Gebühr/, twelve: /fünfzehn/ },
+      ja: { translate: /翻訳/, fee: /手数料/, twelve: /十五/ },
+      es: { translate: /traduc/i, fee: /comisión/, twelve: /quince/ },
+      fr: { translate: /tradui/i, fee: /frais/, twelve: /quinze/ },
+      it: { translate: /tradot|traduc/i, fee: /commission|spes/, twelve: /quindici/ },
+      pt: { translate: /traduz/i, fee: /taxa|comiss/, twelve: /quinze/ },
+      tr: { translate: /çevri/i, fee: /ücret/, twelve: /on beş/ },
+      vi: { translate: /dịch/i, fee: /phí/, twelve: /mười lăm/ },
+      hi: { translate: /अनुवाद|अनूदित/, fee: /शुल्क|फ़ीस/, twelve: /पंद्रह/ },
+      uz: { translate: /tarjima/i, fee: /haq|komissiya/i, twelve: /o[ʻ']n besh/i },
+      ne: { translate: /अनुवाद|अनूदित/, fee: /शुल्क/, twelve: /पन्ध्र/ },
+      mn: { translate: /орчуул/i, fee: /хураамж|төлбөр/i, twelve: /арван тав/i },
     };
 
     for (const lang of LANGS) {

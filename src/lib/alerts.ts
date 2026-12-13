@@ -418,6 +418,49 @@ export const ALERT_MAIL: Record<Lang, MailStrings> = {
     footer: "यह ईमेल आपके Zwihome खाते में सहेजी खोज के कारण भेजा गया है।",
     perMonth: "/माह",
   },
+  uz: {
+    subjectPrefix: "Yangi xona",
+    greeting: "Salom, bu Zwihome.",
+    intro: "Siz saqlagan qidiruvga mos keladigan xona endigina joylashtirildi.",
+    whyLabel: "Siz saqlagan qidiruv",
+    view: "Xonani ko'rish",
+    manage:
+      "Bu xatlarni to'xtatish yoki filtrlarni o'zgartirish uchun hisobingizdagi pochta ogohlantirishlari bo'limida qidiruvni o'chiring.",
+    manageCta: "Ogohlantirishlarni boshqarish",
+    safety:
+      "Xonani shaxsan ko'rmasdan turib pul yubormang. Zwihome hech qachon to'lov yoki depozitni o'z qo'liga olmaydi.",
+    sign: "Zwihome — Seulda qisqa muddatli ijara",
+    footer: "Bu xat Zwihome hisobingizda saqlangan qidiruv sababli yuborildi.",
+    perMonth: "/oy",
+  },
+  ne: {
+    subjectPrefix: "नयाँ कोठा",
+    greeting: "नमस्कार, यो Zwihome हो।",
+    intro: "तपाईंले सुरक्षित गर्नुभएको खोजसँग मिल्ने नयाँ कोठा भर्खरै पोस्ट भएको छ।",
+    whyLabel: "तपाईंको सुरक्षित खोज",
+    view: "कोठा हेर्नुहोस्",
+    manage: "यी इमेल बन्द गर्न वा फिल्टर परिवर्तन गर्न, खाताको इमेल अलर्टमा गएर खोज हटाउनुहोस्।",
+    manageCta: "अलर्ट व्यवस्थापन",
+    safety: "कोठा आफैं नदेखी कसैलाई पैसा नपठाउनुहोस्। Zwihome ले कहिल्यै भुक्तानी वा धरौटी लिँदैन।",
+    sign: "Zwihome — सियोलमा छोटो अवधिको सबलेट",
+    footer: "तपाईंको Zwihome खातामा सुरक्षित गरिएको खोजका कारण यो इमेल पठाइएको हो।",
+    perMonth: "/महिना",
+  },
+  mn: {
+    subjectPrefix: "Шинэ өрөө",
+    greeting: "Сайн байна уу, энэ Zwihome байна.",
+    intro: "Таны хадгалсан хайлттай тохирох өрөө саяхан нийтлэгдлээ.",
+    whyLabel: "Таны хадгалсан хайлт",
+    view: "Өрөөг харах",
+    manage:
+      "Эдгээр имэйлийг зогсоох эсвэл шүүлтүүрээ өөрчлөхийн тулд бүртгэл дэх имэйл сэрүүлэг хэсгээс хайлтаа устгана уу.",
+    manageCta: "Сэрүүлэг удирдах",
+    safety:
+      "Өрөөг биеэр үзэхээсээ өмнө хэзээ ч мөнгө бүү явуулаарай. Zwihome төлбөр, барьцаа мөнгийг хэзээ ч хариуцдаггүй.",
+    sign: "Zwihome — Сөүл дэх богино хугацааны дэд түрээс",
+    footer: "Zwihome бүртгэлдээ хадгалсан хайлтын улмаас та энэ имэйлийг авч байна.",
+    perMonth: "/сар",
+  },
 };
 
 export type AlertEmail = { subject: string; html: string; text: string };

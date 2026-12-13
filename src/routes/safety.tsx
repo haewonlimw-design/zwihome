@@ -18,7 +18,7 @@ export const Route = createFileRoute("/safety")({
       {
         property: "og:description",
         content:
-          "The four rules that decide whether a sublet in Germany is real — on one page, in twelve languages.",
+          "The four rules that decide whether a sublet in Germany is real — on one page, in fifteen languages.",
       },
     ],
   }),
@@ -31,7 +31,7 @@ const RULES: TKey[] = ["detail.safety1", "detail.safety2", "detail.safety3", "de
 /**
  * The safety page, reached from `/about` after the reader has finished it. The
  * words are the ones the board and every room page already print, so the page
- * speaks in all twelve languages without a second translation to keep in step.
+ * speaks in all fifteen languages without a second translation to keep in step.
  */
 function SafetyPage() {
   const { lang, t } = useLang();

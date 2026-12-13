@@ -30,15 +30,18 @@ import { supabase } from "@/integrations/supabase/client";
 const OG_LOCALE: Record<Lang, string> = {
   ko: "ko_KR",
   en: "en_US",
+  vi: "vi_VN",
   zh: "zh_CN",
-  de: "de_DE",
+  uz: "uz_UZ",
+  ne: "ne_NP",
+  mn: "mn_MN",
   ja: "ja_JP",
+  de: "de_DE",
   es: "es_ES",
   fr: "fr_FR",
   it: "it_IT",
-  pt: "pt_BR",
   tr: "tr_TR",
-  vi: "vi_VN",
+  pt: "pt_BR",
   hi: "hi_IN",
 };
 

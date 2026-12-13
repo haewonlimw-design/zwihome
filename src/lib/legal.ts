@@ -66,7 +66,7 @@ const impressum: Partial<Record<LegalLang, LegalDoc>> = {
       {
         heading: "하는 일",
         paragraphs: [
-          "방을 내놓는 사람이 쓴 글을 한곳에 모아 보여 주고, 열두 개 언어로 번역해 읽는 사람의 언어로 보여 줍니다.",
+          "방을 내놓는 사람이 쓴 글을 한곳에 모아 보여 주고, 열다섯 개 언어로 번역해 읽는 사람의 언어로 보여 줍니다.",
           "매물마다 관리비 포함 월 총액과 전입신고·외국인등록 가능 여부를 표시합니다. 세입자에게 수수료를 받지 않습니다.",
         ],
       },
@@ -94,7 +94,7 @@ const impressum: Partial<Record<LegalLang, LegalDoc>> = {
       {
         heading: "What it does",
         paragraphs: [
-          "It collects what people post about rooms in one place and translates it into twelve languages, shown in the reader's own.",
+          "It collects what people post about rooms in one place and translates it into fifteen languages, shown in the reader's own.",
           "Every room shows its all-in monthly total with utilities included, and whether residence registration (전입신고) and alien registration are possible. Tenants pay no fee.",
         ],
       },

@@ -66,7 +66,7 @@ function isRoomType(value: string): value is ListingFieldsValues["room_type"] {
 }
 
 function isLangValue(value: string): value is Lang {
-  // Every one of the twelve boards, not only the first four: a room written in
+  // Every one of the fifteen boards, not only the first four: a room written in
   // Japanese must keep its language when its host edits it.
   return isLang(value);
 }

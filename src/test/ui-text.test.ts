@@ -40,7 +40,7 @@ describe("UI strings", () => {
     }
   });
 
-  it("maps browser tags to one of the twelve languages", () => {
+  it("maps browser tags to one of the fifteen languages", () => {
     expect(langFromTag("ko-KR")).toBe("ko");
     expect(langFromTag("zh-Hans-CN")).toBe("zh");
     expect(langFromTag("de-DE")).toBe("de");
@@ -52,13 +52,17 @@ describe("UI strings", () => {
     expect(langFromTag("tr-TR")).toBe("tr");
     expect(langFromTag("vi_VN")).toBe("vi");
     expect(langFromTag("hi-IN")).toBe("hi");
+    expect(langFromTag("uz-UZ")).toBe("uz");
+    expect(langFromTag("uz-Cyrl")).toBe("uz");
+    expect(langFromTag("ne-NP")).toBe("ne");
+    expect(langFromTag("mn-MN")).toBe("mn");
     // A language Zwihome does not speak reads as English, never as a guess.
     expect(langFromTag("nl-NL")).toBe("en");
     expect(langFromTag("")).toBe("en");
   });
 
-  it("speaks twelve languages, each in its own words", () => {
-    expect(LANGS).toHaveLength(12);
+  it("speaks fifteen languages, each in its own words", () => {
+    expect(LANGS).toHaveLength(15);
     expect(translate("ja", "nav.search")).toBe("検索");
     expect(translate("es", "nav.search")).toBe("Buscar");
     expect(translate("fr", "nav.search")).toBe("Rechercher");
@@ -67,6 +71,9 @@ describe("UI strings", () => {
     expect(translate("tr", "nav.search")).toBe("Ara");
     expect(translate("vi", "nav.search")).toBe("Tìm");
     expect(translate("hi", "nav.search")).toBe("खोजें");
+    expect(translate("uz", "nav.search")).toBe("Qidirish");
+    expect(translate("ne", "nav.search")).toBe("खोज्नुहोस्");
+    expect(translate("mn", "nav.search")).toBe("Хайх");
   });
 });
 

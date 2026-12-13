@@ -24,7 +24,7 @@ export const Route = createFileRoute("/about")({
       {
         property: "og:description",
         content:
-          "A free notice board for Seoul sublets, in twelve languages — no broker, no tenant fee, no payments.",
+          "A free notice board for Seoul sublets, in fifteen languages — no broker, no tenant fee, no payments.",
       },
     ],
   }),

@@ -6,41 +6,65 @@ import { pt } from "./i18n.pt";
 import { tr } from "./i18n.tr";
 import { vi } from "./i18n.vi";
 import { hi } from "./i18n.hi";
+import { uz } from "./i18n.uz";
+import { ne } from "./i18n.ne";
+import { mn } from "./i18n.mn";
 
 /** The language boards and UI languages Zwihome speaks. */
 export type Lang =
-  "ko" | "en" | "zh" | "de" | "ja" | "es" | "fr" | "it" | "tr" | "vi" | "pt" | "hi";
+  | "ko"
+  | "en"
+  | "vi"
+  | "zh"
+  | "uz"
+  | "ne"
+  | "mn"
+  | "ja"
+  | "de"
+  | "es"
+  | "fr"
+  | "it"
+  | "tr"
+  | "pt"
+  | "hi";
 
 /**
- * The order the language switcher offers them in: the two board languages Zwihome
- * started with, German for the hosts, then the rest by reach.
+ * The order the language switcher offers them in: Korean and English first,
+ * then the five student nationalities with the largest share in Korea
+ * (Vietnamese, Chinese, Uzbek, Nepali, Mongolian), then the rest by reach.
  */
 export const LANGS: Lang[] = [
   "ko",
   "en",
+  "vi",
   "zh",
-  "de",
+  "uz",
+  "ne",
+  "mn",
   "ja",
+  "de",
   "es",
   "fr",
   "it",
-  "vi",
   "tr",
   "pt",
   "hi",
 ];
 
-/** Short label for the language switcher, short enough for twelve buttons. */
+/** Short label for the language switcher, short enough for a picker row. */
 export const LANG_LABEL: Record<Lang, string> = {
   ko: "KO",
   en: "EN",
+  vi: "VI",
   zh: "ZH",
-  de: "DE",
+  uz: "UZ",
+  ne: "NE",
+  mn: "MN",
   ja: "JA",
+  de: "DE",
   es: "ES",
   fr: "FR",
   it: "IT",
-  vi: "VI",
   tr: "TR",
   pt: "PT",
   hi: "HI",
@@ -50,13 +74,16 @@ export const LANG_LABEL: Record<Lang, string> = {
 export const LANG_NATIVE: Record<Lang, string> = {
   ko: "한국어",
   en: "English",
+  vi: "Tiếng Việt",
   zh: "中文",
-  de: "Deutsch",
+  uz: "Oʻzbekcha",
+  ne: "नेपाली",
+  mn: "Монгол",
   ja: "日本語",
+  de: "Deutsch",
   es: "Español",
   fr: "Français",
   it: "Italiano",
-  vi: "Tiếng Việt",
   tr: "Türkçe",
   pt: "Português",
   hi: "हिन्दी",
@@ -66,13 +93,16 @@ export const LANG_NATIVE: Record<Lang, string> = {
 export const LANG_LOCALE: Record<Lang, string> = {
   ko: "ko-KR",
   en: "en-GB",
+  vi: "vi-VN",
   zh: "zh-CN",
-  de: "de-DE",
+  uz: "uz-UZ",
+  ne: "ne-NP",
+  mn: "mn-MN",
   ja: "ja-JP",
+  de: "de-DE",
   es: "es-ES",
   fr: "fr-FR",
   it: "it-IT",
-  vi: "vi-VN",
   tr: "tr-TR",
   pt: "pt-BR",
   hi: "hi-IN",
@@ -204,7 +234,8 @@ const en = {
     "sublet is a temporary sublet: the main tenant rents the room to you for a fixed period.",
   "term.anmeldungHint":
     "residence registration is the residence registration at the city office. It needs the landlord's confirmation (the landlord's confirmation), and a sublet does not always allow it.",
-  "term.warmHint": "Utilities included: the monthly total with 관리비, water and internet already inside.",
+  "term.warmHint":
+    "Utilities included: the monthly total with 관리비, water and internet already inside.",
   "term.kaltHint":
     "The utilities-separate rent covers the room itself; what you actually pay each month is the all-in total.",
 
@@ -295,7 +326,8 @@ const en = {
   "detail.safety1": "View the room in person or in a live video call.",
   "detail.safety2": "Sign a sublease contract before you pay a deposit.",
   "detail.safety3": "Never pay by Western Union, gift cards or crypto.",
-  "detail.safety4": "residence registration needs the landlord's written permission (the landlord's written consent).",
+  "detail.safety4":
+    "residence registration needs the landlord's written permission (the landlord's written consent).",
   "detail.share": "Share",
   "detail.shareCopy": "Copy share text",
   "detail.shareCopied": "Copied! Paste it wherever you like.",
@@ -324,7 +356,8 @@ const en = {
   "contact.clicksOne": "1 contact click",
 
   "message.title": "Message the poster",
-  "message.hint": "Ask about viewing times and residence registration. Never send money in advance.",
+  "message.hint":
+    "Ask about viewing times and residence registration. Never send money in advance.",
   "message.placeholder": "Hello, is the room still available?…",
   "message.send": "Send",
   "message.sending": "Sending…",
@@ -749,16 +782,16 @@ const en = {
 
   "city.title": "{city} sublets & sublet — Zwihome",
   "city.description":
-    "{city} sublets and sublet rooms: {rooms} listed now, average {rent} a month, residence registration marked on each. Twelve languages, no fee — message the host directly.",
+    "{city} sublets and sublet rooms: {rooms} listed now, average {rent} a month, residence registration marked on each. Fifteen languages, no fee — message the host directly.",
   "city.descriptionOne":
-    "One room is listed in {city} right now, at {rent} a month, with residence registration marked. Twelve languages, no fee — message the host directly.",
+    "One room is listed in {city} right now, at {rent} a month, with residence registration marked. Fifteen languages, no fee — message the host directly.",
   "city.descriptionEmpty":
-    "No room is listed in {city} just now. Sublets and sublet in twelve languages — save an alert and get an email when a room in {city} arrives.",
+    "No room is listed in {city} just now. Sublets and sublet in fifteen languages — save an alert and get an email when a room in {city} arrives.",
   "city.h1": "Sublets in {city} · sublet",
   "city.intro":
     "Every room below was posted on Zwihome by the person renting it out in {city}. Read it in your language, then message the host — Zwihome takes no fee and no deposit.",
   "city.introEmpty":
-    "{city} has no room on Zwihome right now. Zwihome gathers sublet in twelve languages — save an alert and the next room in {city} comes to your inbox.",
+    "{city} has no room on Zwihome right now. Zwihome gathers sublet in fifteen languages — save an alert and the next room in {city} comes to your inbox.",
   "city.roomsHeading": "Rooms in {city} right now",
   "city.statRooms": "{n} rooms listed",
   "city.statRoomsOne": "1 room listed",
@@ -1026,8 +1059,7 @@ const ko: Record<TKey, string> = {
   "detail.safety1": "직접 또는 실시간 영상통화로 집을 확인하세요.",
   "detail.safety2": "보증금은 전대 계약서를 쓴 뒤에 보내세요.",
   "detail.safety3": "웨스턴 유니온, 상품권, 코인으로는 절대 보내지 마세요.",
-  "detail.safety4":
-    "전입신고는 집주인의 서면 동의가 있어야 가능해요.",
+  "detail.safety4": "전입신고는 집주인의 서면 동의가 있어야 가능해요.",
   "detail.share": "공유",
   "detail.shareCopy": "공유 문구 복사",
   "detail.shareCopied": "복사했어요! 원하는 곳에 붙여넣으세요.",
@@ -1310,7 +1342,8 @@ const ko: Record<TKey, string> = {
   "admin.title": "운영자 대시보드",
   "admin.subtitle": "신고, 사기 의심, 매물, 오늘의 숫자를 한 곳에서.",
   "admin.deniedTitle": "운영자만 볼 수 있어요",
-  "admin.deniedBody": "Zwihome 운영자를 위한 화면이에요. 운영자 계정으로 로그인하면 볼 수 있습니다.",
+  "admin.deniedBody":
+    "Zwihome 운영자를 위한 화면이에요. 운영자 계정으로 로그인하면 볼 수 있습니다.",
   "admin.signIn": "로그인",
   "admin.backHome": "검색으로",
   "admin.loadError": "대시보드를 불러오지 못했어요.",
@@ -1471,16 +1504,16 @@ const ko: Record<TKey, string> = {
 
   "city.title": "{city} 단기임대 · 단기 전대 매물 — Zwihome",
   "city.description":
-    "{city} 단기임대·단기 전대 매물: 지금 매물 {rooms}개, 평균 월세 {rent}. 매물마다 전입신고 가능 여부가 표시됩니다. 12개 언어, 수수료 없이 방 주인에게 바로 연락하세요.",
+    "{city} 단기임대·단기 전대 매물: 지금 매물 {rooms}개, 평균 월세 {rent}. 매물마다 전입신고 가능 여부가 표시됩니다. 15개 언어, 수수료 없이 방 주인에게 바로 연락하세요.",
   "city.descriptionOne":
-    "{city}에 지금 매물 1개가 올라와 있어요. 월세 {rent}, 전입신고 여부 표시. 12개 언어, 수수료 없이 방 주인에게 바로 연락하세요.",
+    "{city}에 지금 매물 1개가 올라와 있어요. 월세 {rent}, 전입신고 여부 표시. 15개 언어, 수수료 없이 방 주인에게 바로 연락하세요.",
   "city.descriptionEmpty":
-    "{city}에 지금 올라온 방이 없습니다. 새 방이 등록되면 이메일로 알려드릴게요. 12개 언어로 단기 전대 매물을 찾아보세요.",
+    "{city}에 지금 올라온 방이 없습니다. 새 방이 등록되면 이메일로 알려드릴게요. 15개 언어로 단기 전대 매물을 찾아보세요.",
   "city.h1": "{city} 단기임대 · 단기 전대 매물",
   "city.intro":
     "아래 방은 모두 {city}에서 방 주인이 직접 올린 매물입니다. 원하는 언어로 읽고 바로 연락하세요. 쯔비홈은 수수료도 보증금도 받지 않습니다.",
   "city.introEmpty":
-    "{city}에 지금 올라온 방은 없습니다. 쯔비홈은 12개 언어로 서울 단기 전대 매물을 모읍니다. 알림을 신청하면 다음 방이 올라올 때 메일로 알려드려요.",
+    "{city}에 지금 올라온 방은 없습니다. 쯔비홈은 15개 언어로 서울 단기 전대 매물을 모읍니다. 알림을 신청하면 다음 방이 올라올 때 메일로 알려드려요.",
   "city.roomsHeading": "지금 {city}에 올라온 방",
   "city.statRooms": "매물 {n}개",
   "city.statRoomsOne": "매물 1개",
@@ -1546,8 +1579,7 @@ const ko: Record<TKey, string> = {
 const zh: Record<TKey, string> = {
   "brand.tagline": "首尔短租转租，用你的语言",
   "beta.title": "即将开放",
-  "beta.body":
-    "Zwihome 正在用首尔示例房源准备平台。发布房源和消息功能将在真实房东入驻后开放。",
+  "beta.body": "Zwihome 正在用首尔示例房源准备平台。发布房源和消息功能将在真实房东入驻后开放。",
   "beta.back": "浏览房源",
   "brand.name": "Zwihome",
   "card.fees": "含管理费",
@@ -1794,7 +1826,8 @@ const zh: Record<TKey, string> = {
   "post.title": "发布房源",
   "post.subtitle": "把你在脸书、KakaoTalk 或微信写好的帖子直接粘进来，AI 会帮你填表。",
   "post.pasteLabel": "粘贴你的帖子",
-  "post.pastePlaceholder": "例如：转租 3/1–5/31，Neukölln 三人合租一间，Warm ₩650,000，可 迁入申报…",
+  "post.pastePlaceholder":
+    "例如：转租 3/1–5/31，Neukölln 三人合租一间，Warm ₩650,000，可 迁入申报…",
   "post.pasteHint": "粘贴前请删除电话号码、聊天软件 ID 和具体地址，这些不能出现在房源里。",
   "post.autoFill": "AI 自动填写",
   "post.autoFilling": "正在阅读你的帖子…",
@@ -1974,7 +2007,8 @@ const zh: Record<TKey, string> = {
 
   "chat.live": "实时",
   "chat.safetyTitle": "没有亲眼看过房子，不要先付钱",
-  "chat.safetyBody": "要求先付押金、看房前付款、把钥匙寄给你，都是常见骗局。Zwihome 从不经手任何付款。",
+  "chat.safetyBody":
+    "要求先付押金、看房前付款、把钥匙寄给你，都是常见骗局。Zwihome 从不经手任何付款。",
   "chat.with": "与 {name} 的对话",
   "chat.member": "会员",
   "chat.translate": "翻译",
@@ -2166,16 +2200,16 @@ const zh: Record<TKey, string> = {
 
   "city.title": "{city}短租 · 合租 — Zwihome",
   "city.description":
-    "{city}短租与合租：现有 {rooms} 套房源，平均月租 {rent}，每套房源都标注能否 迁入申报。支持十二种语言，无中介费，直接联系房东。",
+    "{city}短租与合租：现有 {rooms} 套房源，平均月租 {rent}，每套房源都标注能否 迁入申报。支持十五种语言，无中介费，直接联系房东。",
   "city.descriptionOne":
-    "{city}目前有 1 套房源，月租 {rent}，标注能否 迁入申报。支持十二种语言，无中介费，直接联系房东。",
+    "{city}目前有 1 套房源，月租 {rent}，标注能否 迁入申报。支持十五种语言，无中介费，直接联系房东。",
   "city.descriptionEmpty":
     "{city}目前没有房源。订阅提醒，有新房间时第一时间邮件通知你，也可以先看看首尔全境的房源。",
   "city.h1": "{city}短租 · 合租房间",
   "city.intro":
     "下面的每一套房源都由{city}的房东直接发布。用你的语言阅读，直接联系房东——Zwihome 不收中介费，也不收押金。",
   "city.introEmpty":
-    "{city}目前还没有房源。Zwihome 用十二种语言汇集首尔短租，订阅提醒后，新房源上架时会邮件通知你。",
+    "{city}目前还没有房源。Zwihome 用十五种语言汇集首尔短租，订阅提醒后，新房源上架时会邮件通知你。",
   "city.roomsHeading": "{city}目前的房源",
   "city.statRooms": "现有 {n} 套",
   "city.statRoomsOne": "现有 1 套",
@@ -2607,7 +2641,8 @@ const de: Record<TKey, string> = {
   "auth.loading": "Einen Moment…",
   "auth.signOut": "Abmelden",
   "auth.signedOut": "Du bist abgemeldet.",
-  "auth.googleFailed": "Die Google-Wohnsitzmeldung wurde nicht abgeschlossen. Bitte nochmal versuchen.",
+  "auth.googleFailed":
+    "Die Google-Wohnsitzmeldung wurde nicht abgeschlossen. Bitte nochmal versuchen.",
   "auth.kakao": "Mit Kakao fortfahren",
   "auth.kakaoFailed": "Die Kakao-Anmeldung wurde nicht abgeschlossen. Bitte nochmal versuchen.",
   "auth.emailAlerts": "E-Mail bei neuen Zimmern und Zwihome-Neuigkeiten",
@@ -2915,12 +2950,12 @@ const de: Record<TKey, string> = {
   "city.descriptionOne":
     "In {city} ist gerade eine Anzeige online: {rent} pro Monat, Wohnsitzmeldung angegeben. Zwölf Sprachen, keine Provision — schreib direkt mit den Vermieter:innen.",
   "city.descriptionEmpty":
-    "In {city} ist gerade kein Zimmer inseriert. Untermiete in zwölf Sprachen — speichere einen Alarm und bekomme eine E-Mail, sobald ein Zimmer in {city} online ist.",
+    "In {city} ist gerade kein Zimmer inseriert. Untermiete in fünfzehn Sprachen — speichere einen Alarm und bekomme eine E-Mail, sobald ein Zimmer in {city} online ist.",
   "city.h1": "Untermiete {city} · Untermiete & WG",
   "city.intro":
     "Jede Anzeige unten hat jemand in {city} selbst eingestellt. Lies sie in deiner Sprache und schreib direkt — Zwihome nimmt keine Provision und keine Kaution.",
   "city.introEmpty":
-    "In {city} ist gerade kein Zimmer auf Zwihome. Zwihome sammelt Untermiete in zwölf Sprachen — ein gespeicherter Alarm bringt das nächste Zimmer in dein Postfach.",
+    "In {city} ist gerade kein Zimmer auf Zwihome. Zwihome sammelt Untermiete in fünfzehn Sprachen — ein gespeicherter Alarm bringt das nächste Zimmer in dein Postfach.",
   "city.roomsHeading": "Zimmer in {city} gerade jetzt",
   "city.statRooms": "{n} Anzeigen",
   "city.statRoomsOne": "1 Anzeige",
@@ -2996,6 +3031,9 @@ export const STRINGS: Record<Lang, Record<TKey, string>> = {
   vi,
   pt,
   hi,
+  uz,
+  ne,
+  mn,
 };
 
 export type TVars = Record<string, string | number>;

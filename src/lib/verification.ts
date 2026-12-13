@@ -345,6 +345,38 @@ export const CODE_MAIL: Record<Lang, CodeMailStrings> = {
     sign: "Zwihome — जर्मनी में Zwischenmiete",
     footer: "बैज पर केवल संस्था का डोमेन दिखता है, आपका पता कभी नहीं।",
   },
+  uz: {
+    subject: "Zwihome tasdiqlash kodingiz",
+    greeting: "Salom, bu Zwihome.",
+    intro: "Hisobingiz sahifasiga shu olti xonali kodni kiriting, nishon paydo bo'ladi.",
+    codeLabel: "Sizning kodingiz",
+    expires: "Kod {minutes} daqiqa amal qiladi.",
+    ignore:
+      "Agar buni o'zingiz so'ramagan bo'lsangiz, xatga e'tibor bermang; kod tez orada kuchini yo'qotadi.",
+    sign: "Zwihome — Seulda qisqa muddatli ijara",
+    footer: "Nishonda faqat tashkilot domeni ko'rinadi, manzilingiz hech qachon ko'rinmaydi.",
+  },
+  ne: {
+    subject: "तपाईंको Zwihome प्रमाणीकरण कोड",
+    greeting: "नमस्कार, यो Zwihome हो।",
+    intro: "यो छ अङ्कको कोड खाता पेजमा प्रवेश गर्नुहोस्, ब्याज देखिनेछ।",
+    codeLabel: "तपाईंको कोड",
+    expires: "कोड {minutes} मिनेटसम्म चल्छ।",
+    ignore: "तपाईंले नमागेको भए यो इमेल बेवास्ता गर्नुहोस्; कोड छिट्टै सकिन्छ।",
+    sign: "Zwihome — सियोलमा छोटो अवधिको सबलेट",
+    footer: "ब्याजमा संस्थाको डोमेन मात्र देखिन्छ, तपाईंको ठेगाना कहिल्यै होइन।",
+  },
+  mn: {
+    subject: "Таны Zwihome баталгаажуулах код",
+    greeting: "Сайн байна уу, энэ Zwihome байна.",
+    intro: "Энэ зургаан оронтой кодыг бүртгэлийн хуудсанд оруулбал тэмдэг гарч ирнэ.",
+    codeLabel: "Таны код",
+    expires: "Код {minutes} минутын турш хүчинтэй.",
+    ignore:
+      "Хэрэв та үүнийг хүсээгүй бол энэ имэйлийг үл тоомсорлоорой; код удахгүй хүчингүй болно.",
+    sign: "Zwihome — Сөүл дэх богино хугацааны дэд түрээс",
+    footer: "Тэмдэг дээр зөвхөн байгууллагын домэйн харагдана, таны хаяг хэзээ ч харагдахгүй.",
+  },
 };
 
 const KIND_LABEL: Record<Lang, Record<VerifyKind, string>> = {
@@ -360,6 +392,9 @@ const KIND_LABEL: Record<Lang, Record<VerifyKind, string>> = {
   tr: { student: "Öğrenci doğrulaması", work: "Çalışan doğrulaması" },
   vi: { student: "Xác minh sinh viên", work: "Xác minh đi làm" },
   hi: { student: "छात्र सत्यापन", work: "कार्य सत्यापन" },
+  uz: { student: "Talabalik tasdig'i", work: "Ish joyini tasdiqlash" },
+  ne: { student: "विद्यार्थी प्रमाणीकरण", work: "काम प्रमाणीकरण" },
+  mn: { student: "Оюутны баталгаажуулалт", work: "Ажлын баталгаажуулалт" },
 };
 
 export type VerificationEmailInput = {

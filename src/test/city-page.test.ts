@@ -127,7 +127,7 @@ describe("Seoul area landing pages", () => {
 
   it("points every language version at the Seoul site and names the one default", () => {
     const alternates = cityAlternates("gangnam");
-    expect(alternates).toHaveLength(13);
+    expect(alternates).toHaveLength(16);
     expect(alternates.map((a) => a.hreflang).sort()).toEqual(
       [
         "de",
@@ -138,8 +138,11 @@ describe("Seoul area landing pages", () => {
         "it",
         "ja",
         "ko",
+        "mn",
+        "ne",
         "pt",
         "tr",
+        "uz",
         "vi",
         "x-default",
         "zh",
@@ -162,7 +165,7 @@ describe("sitemap", () => {
     expect(locs).toContain(`${SITE_URL}/city/mapo-hongdae-sinchon`);
     for (const entry of cities) {
       expect(entry.loc.startsWith(`${SITE_URL}/city/`), entry.loc).toBe(true);
-      expect(entry.alternates).toHaveLength(13);
+      expect(entry.alternates).toHaveLength(16);
     }
   });
 

@@ -11,16 +11,32 @@ import { postLanguage, readLanguage } from "@/lib/listing-parse";
 import { buildVerificationEmail } from "@/lib/verification";
 
 /** The languages Zwihome added after the first four boards. */
-const ADDED: Lang[] = ["ja", "es", "fr", "it", "pt", "tr", "vi", "hi"];
+const ADDED: Lang[] = ["ja", "es", "fr", "it", "pt", "tr", "vi", "hi", "uz", "ne", "mn"];
 
 /** Every `{placeholder}` a string uses, so a translation cannot drop one. */
 function placeholders(text: string): string[] {
   return [...text.matchAll(/\{([a-zA-Z]+)\}/g)].map((match) => match[1] ?? "").sort();
 }
 
-describe("the twelve UI languages", () => {
-  it("lists the added eight beside the first four", () => {
-    expect(LANGS).toEqual(["ko", "en", "zh", "de", "ja", "es", "fr", "it", "vi", "tr", "pt", "hi"]);
+describe("the fifteen UI languages", () => {
+  it("lists the added eleven beside the first four", () => {
+    expect(LANGS).toEqual([
+      "ko",
+      "en",
+      "vi",
+      "zh",
+      "uz",
+      "ne",
+      "mn",
+      "ja",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "tr",
+      "pt",
+      "hi",
+    ]);
     for (const lang of ADDED) {
       expect(LANG_LABEL[lang], lang).toBeTruthy();
       expect(LANG_NATIVE[lang], lang).toBeTruthy();
@@ -70,7 +86,7 @@ describe("the twelve UI languages", () => {
 });
 
 describe("the reading pages in the added languages", () => {
-  it("writes about and contact in all eight", () => {
+  it("writes about and contact in all eleven", () => {
     for (const lang of ADDED) {
       for (const doc of [ABOUT[lang], CONTACT[lang]]) {
         expect(doc.title, lang).toBeTruthy();
@@ -98,12 +114,12 @@ describe("the reading pages in the added languages", () => {
       );
       expect(text, lang).not.toMatch(/한스 아이슬러|Hanns Eisler|UdK|HfM/);
       expect(text, lang).toMatch(
-        /중개|broker|Makler|中介|仲介|agencia|agence|agenzia|intermedi|aracı|môi giới|दलाल/i,
+        /중개|broker|Makler|中介|仲介|agencia|agence|agenzia|intermedi|aracı|môi giới|दलाल|vositachi|зууч/i,
       );
     }
   });
 
-  it("prints the real operator address on the legal pages in all eight", () => {
+  it("prints the real operator address on the legal pages in all eleven", () => {
     for (const lang of ADDED) {
       for (const page of ["impressum", "privacy", "terms"] as const) {
         const doc = LEGAL[page][lang];
@@ -146,7 +162,7 @@ describe("city pages in the added languages", () => {
     }
   });
 
-  it("declares all twelve versions for a crawler", () => {
+  it("declares all fifteen versions for a crawler", () => {
     for (const lang of ADDED) {
       expect(cityAlternates("gangnam").map((a) => a.hreflang)).toContain(lang);
     }
@@ -173,6 +189,9 @@ describe("the post's own language", () => {
     ).toBe("pt");
     expect(postLanguage("Merhaba, oda şubat ayından itibaren müsait ve eşyalı.")).toBe("tr");
     expect(postLanguage("Xin chào, phòng còn trống từ tháng Hai và có nội thất.")).toBe("vi");
+    expect(postLanguage("Salom, xona fevraldan bo'sh va mebelli, ijara narxi oyiga 650.")).toBe("uz");
+    expect(postLanguage("सियोलमा फेब्रुअरीदेखि कोठा खाली छ, भाडा महिनाको ६५० हो।")).toBe("ne");
+    expect(postLanguage("Сайн байна уу, өрөө хоёрдугаар сараас сул, түрээс сард 650.")).toBe("mn");
     expect(postLanguage("Hello, the room is available from February and furnished.")).toBe("en");
   });
 
@@ -186,6 +205,11 @@ describe("the post's own language", () => {
     expect(readLanguage("Türkçe")).toBe("tr");
     expect(readLanguage("vi")).toBe("vi");
     expect(readLanguage("हिन्दी")).toBe("hi");
+    expect(readLanguage("Oʻzbekcha")).toBe("uz");
+    expect(readLanguage("uz")).toBe("uz");
+    expect(readLanguage("नेपाली")).toBe("ne");
+    expect(readLanguage("Монгол")).toBe("mn");
+    expect(readLanguage("mn-MN")).toBe("mn");
   });
 });
 
