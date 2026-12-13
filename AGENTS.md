@@ -14,7 +14,7 @@ getzwi.de and a German room can never appear here.
   worker name `zwihome`, account `haewonlim.w@gmail.com`)
 - Database, auth, photo storage: Supabase project `zwihome-kr`
   (`https://dpmmfhnjfrfrcxzayxys.supabase.co`, bucket `listing-photos`,
-  12 languages, rent/deposit limits in won)
+  15 languages, rent/deposit limits in won)
 - Netlify is no longer used for this site (the free credits ran out).
 
 ## Code map
@@ -40,8 +40,8 @@ getzwi.de and a German room can never appear here.
 
 `supabase/migrations/` holds the German migration series with two Korean
 changes baked in: the rent/deposit ranges are won (`0 … 10,000,000` monthly,
-`0 … 100,000,000` deposit) and every language check accepts all twelve board
-languages. `0019_backfill_translations.sql` is skipped (it backfills German
+`0 … 100,000,000` deposit) and every language check accepts all fifteen board
+languages (0022 carries the newest three). `0019_backfill_translations.sql` is skipped (it backfills German
 listing ids that do not exist here).
 
 ```bash
